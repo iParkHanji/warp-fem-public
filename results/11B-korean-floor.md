@@ -159,3 +159,11 @@ the 250 mm bend and none at the 100 mm bend, and does not reverse the ranking. I
 is stated above and is not part of the 2-D ranking.
 
 [6] C. Geuzaine and J.-F. Remacle, "Gmsh: A 3-D finite element mesh generator with built-in pre- and post-processing facilities," *Int. J. Numer. Methods Eng.*, vol. 79, no. 11, pp. 1309-1331, 2009; gmsh 4.15.2, GPLv2+.
+
+## 11. Corrections (2026-11-30)
+
+- "Below common practice (about five pipe diameters)" for the 50 mm bend radius at 100 mm pitch has no source: no
+  reference for the five-diameter figure was opened in this campaign; it came from the main session's instruction for
+  the bend check. It also appears in the hashed `results/11-protocol-B.md` (line 134) and `results/11B-amendment-A1.md`
+  (line 34), which stay unchanged. Read it only as "tighter than common practice", without a number. No result or
+  verdict depends on it.
