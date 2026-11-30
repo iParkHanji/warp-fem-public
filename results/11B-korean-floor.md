@@ -165,5 +165,6 @@ is stated above and is not part of the 2-D ranking.
 - "Below common practice (about five pipe diameters)" for the 50 mm bend radius at 100 mm pitch has no source: no
   reference for the five-diameter figure was opened in this campaign; it came from the main session's instruction for
   the bend check. It also appears in the hashed `results/11-protocol-B.md` (line 134) and `results/11B-amendment-A1.md`
-  (line 34), which stay unchanged. Read it only as "tighter than common practice", without a number. No result or
-  verdict depends on it.
+  (line 34), which stay unchanged. "Common practice" itself has no opened source either, so the whole comparison is
+  unsourced: read only the radius itself (R = p/2 = 50 mm at 100 mm pitch); whether a pipe can take it is a question
+  for the pipe's data sheet, which was not opened. No result or verdict depends on it.
