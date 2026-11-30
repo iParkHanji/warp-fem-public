@@ -116,8 +116,8 @@ def build():
     xc = Vector((0, 0, 1)).cross(zc).normalized()
     yc = zc.cross(xc)
     co.rotation_euler = Matrix((xc, yc, zc)).transposed().to_euler()
-    # shift the view a little up so the text rows fit
-    co.location = co.location + 0.6 * yc
+    # shift the view a little up so the text rows fit; 2026-11-30: model moved up 0.8 unit so it clears the legend row
+    co.location = co.location - 0.2 * yc
 
     font = bpy.data.fonts.load(FONT)
 

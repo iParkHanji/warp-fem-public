@@ -1,0 +1,14 @@
+2026-11-30 15:20:42 start cheng-still (small) shift=-0.2yc
+2026-11-30 15:20:47 done cheng-still small
+2026-11-30 15:20:50 start cheng-process frames
+2026-11-30 15:21:19 done cheng-process frames
+2026-11-30 15:21:24 start cheng-process-large frames
+2026-11-30 15:21:55 done cheng-process-large frames
+2026-11-30 15:22:04 start still-large
+2026-11-30 15:22:05 done still-large
+2026-11-30 15:22:44 rerun: large clip with revised fix (zoom 24, shift 0.35, legend -0.24) - start
+2026-11-30 15:23:19 done cheng-process-large frames (rev2)
+2026-11-30 15:24:12 rerun large rev3 (zoom 1.05, shift .45, legend -0.30) start
+2026-11-30 15:24:43 done large frames rev3
+2026-11-30 15:25:20 start stills
+2026-11-30 15:25:22 done stills

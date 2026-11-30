@@ -20,6 +20,7 @@ from mathutils import Matrix, Vector
 
 SCALE = 10.0          # displacement magnification
 ZS = 5.0              # thickness magnification
+ZOOM = 1.05           # frame 5 % wider so the package clears the legend row; label sizes/positions scale with it (unchanged on screen)
 FONT = "/System/Library/Fonts/AppleSDGothicNeo.ttc"
 FONT_LATIN = "/System/Library/Fonts/Helvetica.ttc"
 _REPO = __import__("pathlib").Path(__file__).resolve().parents[1]
@@ -106,7 +107,7 @@ def build():
     fo = bpy.data.objects.new("fill", fill); sc.collection.objects.link(fo)
     fo.rotation_euler = (math.radians(80), math.radians(0), math.radians(160))
 
-    cam = bpy.data.cameras.new("cam"); cam.type = "ORTHO"; cam.ortho_scale = 23.0
+    cam = bpy.data.cameras.new("cam"); cam.type = "ORTHO"; cam.ortho_scale = 23.0 * ZOOM
     cam.clip_start, cam.clip_end = 0.1, 300
     co = bpy.data.objects.new("cam", cam); sc.collection.objects.link(co); sc.camera = co
     target = Vector((0.0, 3.0, 0.4))
@@ -116,8 +117,8 @@ def build():
     xc = Vector((0, 0, 1)).cross(zc).normalized()
     yc = zc.cross(xc)
     co.rotation_euler = Matrix((xc, yc, zc)).transposed().to_euler()
-    # shift the view a little up so the text rows fit
-    co.location = co.location + 0.6 * yc
+    # shift the view a little up so the text rows fit (2026-11-30: 0.6 -> 0.45 with ZOOM; camera scale keeps label size)
+    co.location = co.location + 0.45 * yc; co.scale = (ZOOM, ZOOM, ZOOM)
 
     font = bpy.data.fonts.load(FONT)
 
@@ -151,7 +152,7 @@ def build():
     text("변위 %d배, 두께 %d배 확대 · W = 기판 아랫면 최고점과 최저점의 차" % (SCALE, ZS), -10.6, -5.75, 0.46, C_GREY)
     lx = -10.6
     for g, (nm, col) in enumerate(zip(NAMES, (C_SUB, C_BUMP, C_DIE, C_EMC))):
-        rect(lx, -4.95, lx + 0.7, -4.35, col); text(nm, lx + 0.95, -4.65, 0.56)
+        rect(lx, -5.25, lx + 0.7, -4.65, col); text(nm, lx + 0.95, -4.95, 0.56)
         lx += 4.4
 
     def label(st_name, T, W, interp):
