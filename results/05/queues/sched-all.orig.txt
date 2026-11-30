@@ -1,0 +1,57 @@
+# remaining mesh/time-step checks (was q2)
+P-ve-n12 3 run mode=ve n=12 ncool=120
+P-el-n12-z2 2 run mode=el n=12 nel_c1=2 nel_mould=2
+P-el-n12-g3 2 run mode=el n=12 nz_gauss=3
+P-ve-n12-z2 5 run mode=ve n=12 ncool=120 nel_c1=2 nel_mould=2
+P-ve-n12-g3 4 run mode=ve n=12 ncool=120 nz_gauss=3
+P-ve-n12-c30 3 run mode=ve n=12 ncool=30
+P-ve-n12-c60 3 run mode=ve n=12 ncool=60
+P-ve-n12-c240 3 run mode=ve n=12 ncool=240
+# viscoelastic homogenisation patch (check c)
+patch-ve-h3 6 patch 3.0 ve
+B-el-embedded 2 run mode=el n=12 films=embedded
+B-el-fcu0 2 run mode=el n=12 f_cu=0
+B-el-fcu0.6 2 run mode=el n=12 f_cu=0.6
+B-el-ox300 2 run mode=el n=12 ox_T=300
+B-el-cu120 2 run mode=el n=12 cu_T=120
+B-el-grind375 2 run mode=el n=12 grind_h=0.375
+B-ve-embedded 3 run mode=ve n=12 ncool=120 films=embedded
+B-ve-fcu0 3 run mode=ve n=12 ncool=120 f_cu=0
+B-ve-fcu0.6 3 run mode=ve n=12 ncool=120 f_cu=0.6
+B-ve-ox300 3 run mode=ve n=12 ncool=120 ox_T=300
+B-ve-cu120 3 run mode=ve n=12 ncool=120 cu_T=120
+B-ve-grind375 3 run mode=ve n=12 ncool=120 grind_h=0.375
+B-ve-cool10min 3 run mode=ve n=12 ncool=120 cool_emc=600
+V-emc2 3 run mode=ve n=12 ncool=120 a_emc1=8e-6 a_emc2=30e-6
+V-emc3 3 run mode=ve n=12 ncool=120 a_emc1=10e-6 a_emc2=40e-6
+V-mould400 3 run mode=ve n=12 ncool=120 mould_h=0.400
+V-mould450 3 run mode=ve n=12 ncool=120 mould_h=0.450
+V-mould550 3 run mode=ve n=12 ncool=120 mould_h=0.550
+V-mould700 3 run mode=ve n=12 ncool=120 mould_h=0.700
+D-si700 2 run mode=el n=12 hist=debond carrier2=si t_c2=0.7
+D-si800 2 run mode=el n=12 hist=debond carrier2=si t_c2=0.8
+D-si900 2 run mode=el n=12 hist=debond carrier2=si t_c2=0.9
+D-si1000 2 run mode=el n=12 hist=debond carrier2=si t_c2=1.0
+D-gl700 2 run mode=el n=12 hist=debond carrier2=glass t_c2=0.7
+D-gl800 2 run mode=el n=12 hist=debond carrier2=glass t_c2=0.8
+D-gl900 2 run mode=el n=12 hist=debond carrier2=glass t_c2=0.9
+D-gl1000 2 run mode=el n=12 hist=debond carrier2=glass t_c2=1.0
+S-shift+ 3 run mode=ve n=12 ncool=120 emc_shift=0.25
+S-shift- 3 run mode=ve n=12 ncool=120 emc_shift=-0.25
+S-shift+h 3 run mode=ve n=12 ncool=120 emc_shift=0.125
+S-shift-h 3 run mode=ve n=12 ncool=120 emc_shift=-0.125
+S-slope+ 3 run mode=ve n=12 ncool=120 emc_slope=1.05
+S-slope- 3 run mode=ve n=12 ncool=120 emc_slope=0.95
+S-Escale+ 3 run mode=ve n=12 ncool=120 emc_Escale=1.05
+S-Escale- 3 run mode=ve n=12 ncool=120 emc_Escale=0.95
+S-a1+ 3 run mode=ve n=12 ncool=120 a_emc1=7.35e-6
+S-a1- 3 run mode=ve n=12 ncool=120 a_emc1=6.65e-6
+S-diet+ 3 run mode=ve n=12 ncool=120 die_t_scale=1.01
+S-diet- 3 run mode=ve n=12 ncool=120 die_t_scale=0.99
+S-diet+h 3 run mode=ve n=12 ncool=120 die_t_scale=1.005
+S-diet-h 3 run mode=ve n=12 ncool=120 die_t_scale=0.995
+S-pishift+ 3 run mode=ve n=12 ncool=120 pi_shift=0.25
+S-pishift- 3 run mode=ve n=12 ncool=120 pi_shift=-0.25
+# finest mesh-study levels, alone
+P-ve-n24 10 run mode=ve n=24 ncool=120
+P-el-n32 9 run mode=el n=32

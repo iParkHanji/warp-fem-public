@@ -1,0 +1,40 @@
+2026-11-15 17:55:09 start nl-q-h40 (h=40 supports=1 save=results/06/nl-q-h40.npz) free 93%
+2026-11-15 17:55:52 end nl-q-h40 rc=0 43.06 real 42.86 user 0.18 sys peakRSS=0.18 GB
+2026-11-15 17:55:52 start nl-full-h20 (h=20 full=1 save=results/06/nl-full-h20.npz) free 93%
+2026-11-15 17:59:28 serial queue stopped to try a parallel queue (coordinator message); the parallel launch was denied by the permission system, so runs stay one at a time; nl-full-h20 continues (end not logged here, see nl-full-h20.time)
+2026-11-15 18:01:22 start nl-full-h20-imp (h=20 full=1 imp=0.001 save=results/06/nl-full-h20-imp.npz) free 93%
+2026-11-15 18:01:30 (recorded afterwards) nl-full-h20 ended: 328.70 real 327.71 user 0.86 sys peakRSS=1.52 GB
+2026-11-15 18:06:56 end nl-full-h20-imp rc=0 334.13 real 333.11 user 0.88 sys peakRSS=1.54 GB
+2026-11-15 18:06:56 start nl-q-h20 (h=20 supports=1) free 93%
+2026-11-15 18:09:32 end nl-q-h20 rc=0 155.91 real 155.48 user 0.36 sys peakRSS=0.38 GB
+2026-11-15 18:09:32 start nl-q-h10 (h=10 supports=1 save=results/06/nl-q-h10.npz) free 93%
+2026-11-15 18:09:58 end nl-q-h10 rc=143 25.56 real 25.42 user 0.12 sys peakRSS=1.24 GB
+2026-11-15 18:09:58 start nl-q-h10-kc10 (h=10 supports=1 kc=10) free 93%
+2026-11-15 18:10:00 queue stopped by hand during nl-q-h10: gravity ramp failed at limit points (snap-through) in the h=20 support cases; snap handling added to scripts/hu_nl_run.py supported(); support cases of all meshes rerun
+2026-11-15 18:14:34 nl-q-h20 rerun by hand with snap handling (eig=0): 241.24 real 240.20 user 0.80 sys
+2026-11-15 18:14:50 nl-q-h20 rerun with snap handling done: 241 s, 0.37 GB
+2026-11-15 18:14:50 start nl-q-h10 (h=10 supports=1 save=results/06/nl-q-h10.npz) free 92%
+2026-11-15 18:36:23 end nl-q-h10 rc=0 1293.24 real 1288.78 user 3.69 sys peakRSS=1.48 GB
+2026-11-15 18:36:23 queue done
+2026-11-15 18:36:33 start nl-full-h20-eig (scripts/hu_nl_run.py path results/06/nl-full-h20-eig.json h=20 full=1 eigstep=1) free 93%
+2026-11-15 18:48:19 end nl-full-h20-eig rc=0 706.20 real 703.93 user 1.89 sys peakRSS=1.88 GB
+2026-11-15 18:48:19 start nl-branches-h10 (scripts/hu_nl_branches.py results/06/nl-branches-h10.json h=10) free 92%
+2026-11-15 18:58:21 end nl-branches-h10 rc=0 601.63 real 599.81 user 1.60 sys peakRSS=1.18 GB
+2026-11-15 18:58:21 start nl-export-render (scripts/hu_nl_export_render.py viz/hu-nl-render.npz h=10) free 93%
+2026-11-15 19:08:38 end nl-export-render rc=0 617.02 real 614.81 user 1.83 sys peakRSS=1.71 GB
+2026-11-15 19:08:38 serial queue done
+2026-11-15 19:11:58 Blender still + 448 frames rendered (no solve running), viz/hu-nl-process.mp4 18.7 s; frames deleted
+2026-11-15 19:11:58 start nl-q-h10-kc10 (scripts/hu_nl_run.py path results/06/nl-q-h10-kc10.json h=10 supports=1 kc=10 supsteps=5 eig=0) free 93%
+2026-11-15 19:25:19 end nl-q-h10-kc10 rc=0 800.54 real 796.90 user 2.23 sys peakRSS=1.18 GB
+2026-11-15 19:25:19 start nl-P-q-h25-alpha1e-4 (scripts/hu_nl_run.py path results/06/nl-P-q-h25-alpha1e-4.json h=25 alpha=1e-4 eig=0) free 92%
+2026-11-15 19:25:25 end nl-P-q-h25-alpha1e-4 rc=0 5.72 real 5.65 user 0.06 sys peakRSS=0.23 GB
+2026-11-15 19:25:25 start lin-Pwhole-nu03-q-h25 (scripts/hu_nl_run.py path results/06/lin-Pwhole-nu03-q-h25.json h=25 linear=1 whole=1 nu=0.3 eig=0) free 92%
+2026-11-15 19:25:29 end lin-Pwhole-nu03-q-h25 rc=0 4.06 real 4.00 user 0.05 sys peakRSS=0.23 GB
+2026-11-15 19:25:29 start nl-full-h20-sup (scripts/hu_nl_run.py path results/06/nl-full-h20-sup.json h=20 full=1 supports=1 supsteps=45 eig=0) free 92%
+2026-11-15 19:26:01 serial queue stopped after starting nl-full-h20-sup (which continues); nl-q-h5 moved behind the k = 10 all-step run (penalty rule of the protocol)
+2026-11-15 19:39:17 start nl-q-h10-kc10-all (scripts/hu_nl_run.py path results/06/nl-q-h10-kc10-all.json h=10 supports=1 kc=10 eig=0) free 93%
+2026-11-15 19:39:25 (recorded afterwards) nl-full-h20-sup ended: 824.97 real 821.30 user 2.68 sys peakRSS=1.28 GB
+2026-11-15 20:03:37 end nl-q-h10-kc10-all rc=0 1459.70 real 1452.83 user 5.37 sys peakRSS=1.29 GB
+2026-11-15 20:03:37 start nl-q-h5 (scripts/hu_nl_run.py path results/06/nl-q-h5.json h=5 supports=1 supsteps=5 eig=0) free 93%
+2026-11-15 21:12:23 end nl-q-h5 rc=0 4126.47 real 4107.79 user 14.71 sys peakRSS=5.15 GB
+2026-11-15 21:12:23 serial queue done

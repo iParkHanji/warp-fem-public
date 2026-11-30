@@ -1,0 +1,2 @@
+small-ve-h10: mode=ve h=10.0 linear=False alpha=0.001 imp=0.001 ndof=11532 free=9804 cells=756 gp_inside=25404
+  pi_hot    T= 120.0  W -0.0009 mm (edge -0.0003, rim -0.0007..+0.0002)  K1 -0.00005 K2 +0.00000 1/m  ratio -0.059  neg 0  eig ['5.09e-05', '5.09e-05', '1.55e-04']

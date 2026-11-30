@@ -1,0 +1,14 @@
+# mesh study (check d) and time steps (check e)
+P-el-n8 mode=el n=8
+P-el-n12 mode=el n=12
+P-el-n24 mode=el n=24
+P-ve-n8 mode=ve n=8 ncool=120
+P-ve-n12 mode=ve n=12 ncool=120
+P-el-n12-z2 mode=el n=12 nel_c1=2 nel_mould=2
+P-el-n12-g3 mode=el n=12 nz_gauss=3
+P-ve-n12-z2 mode=ve n=12 ncool=120 nel_c1=2 nel_mould=2
+P-ve-n12-g3 mode=ve n=12 ncool=120 nz_gauss=3
+P-ve-n12-c30 mode=ve n=12 ncool=30
+P-ve-n12-c60 mode=ve n=12 ncool=60
+P-ve-n12-c240 mode=ve n=12 ncool=240
+P-ve-n24 mode=ve n=24 ncool=120

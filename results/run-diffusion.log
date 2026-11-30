@@ -1,0 +1,23 @@
+### .venv/lib/python3.12/site-packages/warp/examples/fem/example_diffusion.py --headless --device cpu --resolution 50 --degree 2
+Module warp.fem.linalg a889b2f load on device 'cpu' took 38.04 ms  (compiled)
+Module warp.sparse 28a4ccb load on device 'cpu' took 304.29 ms  (compiled)
+Module _bsr_assign_copy_blocks_25808539 67ad333 load on device 'cpu' took 111.61 ms  (compiled)
+Module make_bsr_mm_count_coeffs__locals__bsr_mm_count_coeffs_65a0dbd4 663e62b load on device 'cpu' took 98.64 ms  (compiled)
+Module _bsr_axpy_add_block_afd50a07 dd4d7a8 load on device 'cpu' took 73.05 ms  (compiled)
+Module _bsr_mm_compute_values_e9110762 5b979fa load on device 'cpu' took 103.72 ms  (compiled)
+Module _bsr_get_diag_kernel_5fe2732f fe204cc load on device 'cpu' took 67.77 ms  (compiled)
+Module _extract_inverse_diagonal_scalar_fd2a1187 8675876 load on device 'cpu' took 53.75 ms  (compiled)
+Module _create_tiled_dot_kernels__locals__block_dot_kernel_ade8352a f777f27 load on device 'cpu' took 94.89 ms  (compiled)
+Module _create_tiled_dot_kernels__locals__block_sum_kernel_04a92477 9b58765 load on device 'cpu' took 75.02 ms  (compiled)
+Module warp.optim.linear 547bb1a load on device 'cpu' took 485.81 ms  (compiled)
+Module _diag_mv_kernel_55845888 59230c5 load on device 'cpu' took 68.18 ms  (compiled)
+cg: at iteration 0 error = 	 212.35330414488493  	 tol: 0.021235329785207535
+cg: at iteration 10 error = 	 19.20304633451137  	 tol: 0.021235329785207535
+cg: at iteration 20 error = 	 9.500202377573004  	 tol: 0.021235329785207535
+cg: at iteration 30 error = 	 5.897979920682622  	 tol: 0.021235329785207535
+cg: at iteration 40 error = 	 5.058425582388121  	 tol: 0.021235329785207535
+cg: at iteration 50 error = 	 4.057022627731907  	 tol: 0.021235329785207535
+cg: at iteration 60 error = 	 4.2366982030607705  	 tol: 0.021235329785207535
+cg: at iteration 70 error = 	 0.006426174012224164  	 tol: 0.021235329785207535
+cg: terminated after 70 iterations with error = 	 0.006426174012224164 (OK)
+  5.91s user 0.16s system 86% cpu 7.045 total

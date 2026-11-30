@@ -1,0 +1,30 @@
+# bounds on unstated inputs (secondary 3), n = 12, elastic and viscoelastic
+B-el-embedded mode=el n=12 films=embedded
+B-el-fcu0 mode=el n=12 f_cu=0
+B-el-fcu0.6 mode=el n=12 f_cu=0.6
+B-el-ox300 mode=el n=12 ox_T=300
+B-el-cu120 mode=el n=12 cu_T=120
+B-el-grind375 mode=el n=12 grind_h=0.375
+B-ve-embedded mode=ve n=12 ncool=120 films=embedded
+B-ve-fcu0 mode=ve n=12 ncool=120 f_cu=0
+B-ve-fcu0.6 mode=ve n=12 ncool=120 f_cu=0.6
+B-ve-ox300 mode=ve n=12 ncool=120 ox_T=300
+B-ve-cu120 mode=ve n=12 ncool=120 cu_T=120
+B-ve-grind375 mode=ve n=12 ncool=120 grind_h=0.375
+B-ve-cool10min mode=ve n=12 ncool=120 cool_emc=600
+# paper's EMC variants (secondary 4), VE n = 12
+V-emc2 mode=ve n=12 ncool=120 a_emc1=8e-6 a_emc2=30e-6
+V-emc3 mode=ve n=12 ncool=120 a_emc1=10e-6 a_emc2=40e-6
+V-mould400 mode=ve n=12 ncool=120 mould_h=0.400
+V-mould450 mode=ve n=12 ncool=120 mould_h=0.450
+V-mould550 mode=ve n=12 ncool=120 mould_h=0.550
+V-mould700 mode=ve n=12 ncool=120 mould_h=0.700
+# debond (secondary 5), elastic n = 12
+D-si700 mode=el n=12 hist=debond carrier2=si t_c2=0.7
+D-si800 mode=el n=12 hist=debond carrier2=si t_c2=0.8
+D-si900 mode=el n=12 hist=debond carrier2=si t_c2=0.9
+D-si1000 mode=el n=12 hist=debond carrier2=si t_c2=1.0
+D-gl700 mode=el n=12 hist=debond carrier2=glass t_c2=0.7
+D-gl800 mode=el n=12 hist=debond carrier2=glass t_c2=0.8
+D-gl900 mode=el n=12 hist=debond carrier2=glass t_c2=0.9
+D-gl1000 mode=el n=12 hist=debond carrier2=glass t_c2=1.0

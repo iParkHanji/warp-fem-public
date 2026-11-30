@@ -1,0 +1,43 @@
+19:58:26 start small-el-h10 free=93% :: mode=el h=10 alpha=1e-3
+19:59:21 done small-el-h10 rc=0 rss=1.30GB :: small-el-h10 done (55 s): step1: W=+0.0009 step2: W=+0.0022 step3: W=+0.0016
+19:59:21 start small-ve-h10 free=93% :: mode=ve h=10 alpha=1e-3
+19:59:31 stopped: small-el-h10 had the 1-um imperfection on (it dominates at CTE x 1e-3); small-load checks rerun with imp=0
+19:59:42 start small-el-h10 free=93% :: mode=el h=10 alpha=1e-3 imp=0
+20:00:37 done small-el-h10 rc=0 rss=1.31GB :: small-el-h10 done (55 s): step1: W=+0.0002 step2: W=+0.0018 step3: W=+0.0012
+20:00:37 start small-ve-h10 free=93% :: mode=ve h=10 alpha=1e-3 imp=0
+20:01:56 done small-ve-h10 rc=0 rss=1.72GB :: small-ve-h10 done (79 s): step1: W=+0.0001 step2: W=+0.0015 step3: W=+0.0010
+20:01:56 start lin-el-h7.5 free=93% :: mode=el h=7.5 linear=1 imp=0
+20:03:22 done lin-el-h7.5 rc=0 rss=2.80GB :: lin-el-h7.5 done (85 s): step1: W=+0.1600 step2: W=+1.7613 step3: W=+1.1596
+20:03:22 start lin-ve-h7.5 free=93% :: mode=ve h=7.5 linear=1 imp=0
+20:05:16 done lin-ve-h7.5 rc=0 rss=3.25GB :: lin-ve-h7.5 done (114 s): step1: W=+0.1284 step2: W=+1.4937 step3: W=+1.0062
+20:05:16 start nl-el-h7.5 free=92% :: mode=el h=7.5 supports=1 save=1
+20:09:08 stopped nl-el-h7.5 (support cases failed: pin matrix pattern, single-point chuck contact singular); fixed (pins at element level; 1e-4 N/mm springs on the centre's rigid w modes for the chuck cases, force reported); rerun
+20:13:39 support code fixed and tested (test-sup-el-h15: all 9 support solves converge); queue restarted
+20:13:39 skip small-el-h10
+20:13:39 skip small-ve-h10
+20:13:39 skip lin-el-h7.5
+20:13:39 skip lin-ve-h7.5
+20:13:39 start nl-el-h7.5 free=93% :: mode=el h=7.5 supports=1 save=1
+20:20:52 done nl-el-h7.5 rc=0 rss=3.22GB :: nl-el-h7.5 done (432 s): step1: W=+0.1587 step2: W=+1.3371 step3: W=+0.9482
+20:20:52 start nl-ve-h7.5 free=93% :: mode=ve h=7.5 supports=1 save=1
+20:28:15 done nl-ve-h7.5 rc=0 rss=3.77GB :: nl-ve-h7.5 done (443 s): step1: W=+0.1280 step2: W=+1.1923 step3: W=+0.8507
+20:28:15 start nl-el-h15 free=93% :: mode=el h=15
+20:29:00 done nl-el-h15 rc=0 rss=0.65GB :: nl-el-h15 done (45 s): step1: W=+0.1587 step2: W=+1.3365 step3: W=+0.9480
+20:29:00 start nl-el-h10 free=93% :: mode=el h=10 supports=1
+20:32:28 done nl-el-h10 rc=0 rss=1.72GB :: nl-el-h10 done (207 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9472
+20:32:28 start nl-el-h10-k10 free=93% :: mode=el h=10 supports=1 kc=100 kpin=1e6
+20:35:59 done nl-el-h10-k10 rc=0 rss=1.71GB :: nl-el-h10-k10 done (211 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9472
+20:35:59 start nl-ve-h15 free=92% :: mode=ve h=15
+20:36:46 done nl-ve-h15 rc=0 rss=0.75GB :: nl-ve-h15 done (46 s): step1: W=+0.1280 step2: W=+1.1918 step3: W=+0.8504
+20:36:46 start nl-ve-h10 free=92% :: mode=ve h=10
+20:38:37 done nl-ve-h10 rc=0 rss=1.60GB :: nl-ve-h10 done (111 s): step1: W=+0.1280 step2: W=+1.1906 step3: W=+0.8498
+20:38:37 start nl-ve-h10-c120 free=93% :: mode=ve h=10 ncool=120
+20:41:56 done nl-ve-h10-c120 rc=0 rss=1.77GB :: nl-ve-h10-c120 done (198 s): step1: W=+0.1280 step2: W=+1.1909 step3: W=+0.8500
+20:41:56 start nl-el-h5 free=93% :: mode=el h=5
+20:52:13 done nl-el-h5 rc=0 rss=6.82GB :: nl-el-h5 done (616 s): step1: W=+0.1587 step2: W=+1.3354 step3: W=+0.9473
+20:52:13 queue results/07/queues/q1.txt finished
+20:52:13 start lin-el-h10 free=93% :: mode=el h=10 linear=1 imp=0
+20:52:53 done lin-el-h10 rc=0 rss=1.00GB :: lin-el-h10 done (40 s): step1: W=+0.1600 step2: W=+1.7586 step3: W=+1.1580
+20:52:53 start lin-ve-h10 free=93% :: mode=ve h=10 linear=1 imp=0
+20:53:48 done lin-ve-h10 rc=0 rss=1.73GB :: lin-ve-h10 done (54 s): step1: W=+0.1284 step2: W=+1.4913 step3: W=+1.0050
+20:53:48 queue results/07/queues/q2.txt finished

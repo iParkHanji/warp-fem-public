@@ -1,0 +1,3 @@
+# finest mesh-study levels (estimated 10.5 and 8.7 GB from the n = 16 / 24 peaks; budget 14 GB)
+P-ve-n24 mode=ve n=24 ncool=120
+P-el-n32 mode=el n=32

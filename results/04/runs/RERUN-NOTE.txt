@@ -1,0 +1,26 @@
+2026-11-15: the first batch (started 16:03 KST, after the protocol hash at 16:02:38) was stopped by a
+Claude Code session restart. Completed before the stop: P-h50, P-h35.355, P-h25 (JSON + log).
+Interrupted (empty logs, no JSON): P-h17.678, P-h12.5, P-h12.5-dielcte0, paper-actual-h12.5,
+paper-eqref-h12.5, paper-avgref-h12.5. These were rerun unchanged (same command lines, same protocol).
+Between the stop and the rerun, scripts/hu_foplp.py gained only an optional `dump=` argument to
+Staged.run (per-stage cell data for the scikit-fem cross-check); it does not change any computed value.
+rerun started 2026-11-15 16:10:52 KST
+Second interruption (another session restart, ~16:20 KST): the rerun of P-h12.5, P-h12.5-dielcte0 and
+paper-{actual,eqref,avgref}-h12.5 and the gradient run (results/04/gradients-P-h25) were stopped again
+(empty logs). Completed in the meantime: P-h17.678, P-cu230-h25, P-whole-h25, paper-actual-whole-h25,
+P-h25-thinet0.1, P-h25-thinet10, P-h25-nzg2, paper-actual-h25, paper-actual-Q1-h{10,9,8}, and the
+scikit-fem cross-check. The stopped runs were started a third time, unchanged, as detached processes
+(new session) so that a further restart of the Claude session does not stop them.
+third start 2026-11-15 16:23:02 KST
+Cause of the three interruptions (coordinator, 16:34): not session restarts alone but kernel watchdog
+panics of the Mac at 16:09, 16:21 and 16:30, caused by these parallel runs: five or six h = 12.5 mm
+processes at 16-23 GB each (~120 GB on a 64 GB machine). Each forward run kept every stage's SuperLU
+factorisation in memory (9 per run). Changes after that, before any further solve:
+- scripts/hu_foplp.py: a forward run (no gradient) keeps one factorisation at a time (cache cleared when
+  the active set changes; stages that share a stiffness matrix are consecutive). Values unchanged.
+- One solve at a time, OMP/OPENBLAS/VECLIB threads = 8, peak RSS measured with /usr/bin/time -l:
+  P h = 25 mm 2.88 GB, P h = 17.678 mm 6.58 GB (results/04/runs/mem-P-h*.{json,time}); scaling
+  exponent 1.49 in the dof count gives ~16.6 GB for h = 12.5 mm (169k dofs), under the 20 GB limit.
+- The h = 12.5 mm runs then ran one after another from scripts/hu_queue.sh (results/04/runs/queue.log),
+  each with its own peak RSS in results/04/runs/<name>.time.
+queue started 16:38:08; note written 16:39:35

@@ -1,0 +1,35 @@
+Warp 1.19.0 initialized:
+   CUDA not enabled in this build
+   Devices:
+     "cpu"      : "arm"
+   Kernel cache:
+     ~/Library/Caches/warp/1.19.0
+nrow 3417 nnz blocks 52065
+bsr_mv: 0.16 ms
+array_inner: 0.02 ms
+scipy csr matvec: 0.073 ms
+cg check_every=0: 17.72 ms/iter, ret iters [400]
+cg check_every=10: 17.75 ms/iter, ret iters 400
+cg check_every=100: 17.80 ms/iter, ret iters 400
+         615977 function calls (609560 primitive calls) in 3.642 seconds
+
+   Ordered by: cumulative time
+   List reduced from 166 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    3.642    3.642 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1611(cg)
+        1    0.000    0.000    3.642    3.642 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1401(__call__)
+        1    0.000    0.000    3.642    3.642 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1510(_run)
+        1    0.000    0.000    3.624    3.624 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:2694(_run_capturable_loop)
+        1    0.000    0.000    3.624    3.624 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:2758(_run_solver_loop)
+      200    0.001    0.000    3.623    0.018 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1553(do_iteration)
+      402    0.003    0.000    3.509    0.009 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1082(compute)
+     1607    3.496    0.002    3.500    0.002 .venv/lib/python3.12/site-packages/warp/_src/context.py:11241(invoke)
+      804    0.001    0.000    3.467    0.004 .venv/lib/python3.12/site-packages/warp/_src/context.py:11664(launch)
+      201    0.000    0.000    2.353    0.012 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:1542(update_rr_rz)
+      805    0.005    0.000    0.110    0.000 .venv/lib/python3.12/site-packages/warp/_src/context.py:11935(launch)
+      201    0.000    0.000    0.052    0.000 .venv/lib/python3.12/site-packages/warp/_src/optim/linear.py:178(bsr_mv)
+      201    0.002    0.000    0.051    0.000 .venv/lib/python3.12/site-packages/warp/_src/sparse.py:5051(bsr_mv)
+      805    0.001    0.000    0.033    0.000 .venv/lib/python3.12/site-packages/warp/_src/context.py:1412(_add_normalized_overload)
+
+

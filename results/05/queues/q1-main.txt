@@ -1,0 +1,17 @@
+# main comparison runs (protocol P, reporting mesh n = 16)
+P-el-n16 mode=el n=16 keep=1
+P-ve-n16 mode=ve n=16 ncool=120 keep=1
+# calibration partner runs (EMC CTE below Tg = 0)
+P-el-n16-a0 mode=el n=16 a_emc1=0
+P-ve-n16-a0 mode=ve n=16 ncool=120 a_emc1=0
+# paper replica runs (secondary 1)
+R-pi-r16-el mode=el n=16 hist=paper-pi stack=r16
+R-pi-r16ox-el mode=el n=16 hist=paper-pi stack=r16ox
+R-pi-r12ox-el mode=el n=16 hist=paper-pi stack=r12ox
+R-mould-r16-el mode=el n=16 hist=paper-mould stack=r16
+R-pi-r16-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16
+R-pi-r16ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r16ox
+R-pi-r12ox-ve mode=ve n=16 ncool=120 hist=paper-pi stack=r12ox
+R-mould-r16-ve mode=ve n=16 ncool=120 hist=paper-mould stack=r16
+# alternative history (secondary 2)
+P-ve-n16-full mode=ve n=16 ncool=120 hist=full

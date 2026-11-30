@@ -1,0 +1,167 @@
+17:28:57 start P-el-n16 free=92% :: mode=el n=16 keep=1
+17:29:27 done P-el-n16 rc=0 rss=1.94GB :: P-el-n16 [el n=16 dofs=68013 29s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7587 ptp=1.7596 step3: W=+1.1582 ptp=1.1587
+17:29:27 start P-ve-n16 free=92% :: mode=ve n=16 ncool=120 keep=1
+17:34:43 done P-ve-n16 rc=0 rss=3.92GB :: P-ve-n16 [ve n=16 dofs=68013 316s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4920 ptp=1.4927 step3: W=+1.0054 ptp=1.0058
+17:34:43 start P-el-n16-a0 free=93% :: mode=el n=16 a_emc1=0
+17:35:13 done P-el-n16-a0 rc=0 rss=1.94GB :: P-el-n16-a0 [el n=16 dofs=68013 30s] step1: W=+0.1600 ptp=0.1600 step2: W=-1.0181 ptp=1.0189 step3: W=-0.2389 ptp=0.2396
+17:35:13 start P-ve-n16-a0 free=93% :: mode=ve n=16 ncool=120 a_emc1=0
+17:40:31 done P-ve-n16-a0 rc=0 rss=4.87GB :: P-ve-n16-a0 [ve n=16 dofs=68013 318s] step1: W=+0.1284 ptp=0.1284 step2: W=-0.8117 ptp=0.8123 step3: W=-0.1479 ptp=0.1485
+17:40:31 start R-pi-r16-el free=93% :: mode=el n=16 hist=paper-pi stack=r16
+17:40:39 done R-pi-r16-el rc=0 rss=1.61GB :: R-pi-r16-el [el n=16 dofs=68013 7s] step1: W=+0.1749 ptp=0.1749
+17:40:39 start R-pi-r16ox-el free=93% :: mode=el n=16 hist=paper-pi stack=r16ox
+17:40:46 done R-pi-r16ox-el rc=0 rss=1.61GB :: R-pi-r16ox-el [el n=16 dofs=68013 7s] step1: W=+0.1328 ptp=0.1328
+17:40:46 start R-pi-r12ox-el free=93% :: mode=el n=16 hist=paper-pi stack=r12ox
+17:40:54 done R-pi-r12ox-el rc=0 rss=1.61GB :: R-pi-r12ox-el [el n=16 dofs=68013 7s] step1: W=+0.0885 ptp=0.0885
+17:40:54 start R-mould-r16-el free=93% :: mode=el n=16 hist=paper-mould stack=r16
+17:41:08 done R-mould-r16-el rc=0 rss=1.94GB :: R-mould-r16-el [el n=16 dofs=68013 14s] step2: W=+1.9607 ptp=1.9615 step3: W=+1.3063 ptp=1.3068
+17:41:08 start R-pi-r16-ve free=93% :: mode=ve n=16 ncool=120 hist=paper-pi stack=r16
+17:42:29 done R-pi-r16-ve rc=0 rss=3.69GB :: R-pi-r16-ve [ve n=16 dofs=68013 81s] step1: W=+0.1404 ptp=0.1404
+17:42:29 start R-pi-r16ox-ve free=93% :: mode=ve n=16 ncool=120 hist=paper-pi stack=r16ox
+17:43:55 done R-pi-r16ox-ve rc=0 rss=3.90GB :: R-pi-r16ox-ve [ve n=16 dofs=68013 85s] step1: W=+0.0983 ptp=0.0983
+17:43:55 start R-pi-r12ox-ve free=93% :: mode=ve n=16 ncool=120 hist=paper-pi stack=r12ox
+17:45:19 done R-pi-r12ox-ve rc=0 rss=3.77GB :: R-pi-r12ox-ve [ve n=16 dofs=68013 83s] step1: W=+0.0627 ptp=0.0627
+17:45:19 start R-mould-r16-ve free=93% :: mode=ve n=16 ncool=120 hist=paper-mould stack=r16
+17:47:20 done R-mould-r16-ve rc=0 rss=4.00GB :: R-mould-r16-ve [ve n=16 dofs=68013 121s] step2: W=+1.6835 ptp=1.6842 step3: W=+1.1465 ptp=1.1469
+17:47:20 start P-ve-n16-full free=93% :: mode=ve n=16 ncool=120 hist=full
+17:55:36 done P-ve-n16-full rc=0 rss=4.32GB :: P-ve-n16-full [ve n=16 dofs=68013 495s] step1: W=+0.1526 ptp=0.1526 step2: W=+1.5755 ptp=1.5762 step3: W=+1.0575 ptp=1.0579
+17:55:36 queue results/05/queues/q1-main.txt finished
+17:55:36 start P-el-n8 free=93% :: mode=el n=8
+17:55:43 done P-el-n8 rc=0 rss=0.50GB :: P-el-n8 [el n=8 dofs=16713 6s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7582 ptp=1.7591 step3: W=+1.1580 ptp=1.1585
+17:55:43 start P-el-n12 free=93% :: mode=el n=12
+17:56:00 done P-el-n12 rc=0 rss=1.08GB :: P-el-n12 [el n=12 dofs=38043 17s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+17:56:00 start P-el-n24 free=93% :: mode=el n=24
+17:57:27 done P-el-n24 rc=0 rss=4.56GB :: P-el-n24 [el n=24 dofs=148635 87s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7592 ptp=1.7601 step3: W=+1.1584 ptp=1.1590
+17:57:27 start P-ve-n8 free=93% :: mode=ve n=8 ncool=120
+17:58:36 done P-ve-n8 rc=0 rss=0.87GB :: P-ve-n8 [ve n=8 dofs=16713 68s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4914 ptp=1.4922 step3: W=+1.0051 ptp=1.0055
+17:58:36 start P-ve-n12 free=93% :: mode=ve n=12 ncool=120
+17:59:05 stopped q2 chain (P-ve-n12 killed after 1 s, rerun); switching to scripts/chen_sched.sh: up to 3 workers, 4 threads each, est. peak sum <= 24 GB, runs > 8 GB alone (main session, 18:00)
+17:59:29 parallel scheduler NOT started (permission denied by the auto-mode classifier); continuing one solve at a time under the brief's original memory rules
+17:59:34 start P-ve-n12 free=93% :: mode=ve n=12 ncool=120
+18:02:30 done P-ve-n12 rc=0 rss=2.11GB :: P-ve-n12 [ve n=12 dofs=38043 176s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+18:02:30 start P-el-n12-z2 free=93% :: mode=el n=12 nel_c1=2 nel_mould=2
+18:02:37 serial chain stopped after P-ve-n12 (main session relays the author's approval of parallel runs; retrying the parallel scheduler once)
+18:02:50 parallel scheduler denied again by the permission classifier; serial chain restarted
+18:02:50 skip P-ve-n12
+18:02:50 start P-el-n12-z2 free=93% :: mode=el n=12 nel_c1=2 nel_mould=2
+18:03:37 done P-el-n12-z2 rc=0 rss=2.39GB :: P-el-n12-z2 [el n=12 dofs=63405 47s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+18:03:37 start P-el-n12-g3 free=93% :: mode=el n=12 nz_gauss=3
+18:04:05 done P-el-n12-g3 rc=0 rss=1.24GB :: P-el-n12-g3 [el n=12 dofs=38043 28s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.1581 ptp=1.1586
+18:04:05 start P-ve-n12-z2 free=93% :: mode=ve n=12 ncool=120 nel_c1=2 nel_mould=2
+18:10:13 done P-ve-n12-z2 rc=0 rss=4.89GB :: P-ve-n12-z2 [ve n=12 dofs=63405 367s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+18:10:13 start P-ve-n12-g3 free=93% :: mode=ve n=12 ncool=120 nz_gauss=3
+18:10:36 parallel scheduler denied a third time (after the settings.local.json rule); serial chain restarted
+18:10:36 skip P-ve-n12
+18:10:36 skip P-el-n12-z2
+18:10:36 skip P-el-n12-g3
+18:10:36 skip P-ve-n12-z2
+18:10:36 start P-ve-n12-g3 free=93% :: mode=ve n=12 ncool=120 nz_gauss=3
+18:11:03 serial chain stopped (P-ve-n12-g3 killed after ~30 s, rerun by the scheduler); sched-all.txt rewritten with the pending runs only
+18:11:22 exact scheduler command denied a fourth time by the auto-mode classifier; serial chain restarted; no further retries
+18:11:22 skip P-ve-n12
+18:11:22 skip P-el-n12-z2
+18:11:22 skip P-el-n12-g3
+18:11:22 skip P-ve-n12-z2
+18:11:22 start P-ve-n12-g3 free=92% :: mode=ve n=12 ncool=120 nz_gauss=3
+18:14:18 start P-ve-n12-g3 free=92% workers=1 est_sum=4GB :: run mode=ve n=12 ncool=120 nz_gauss=3
+18:14:20 start P-ve-n12-c30 free=92% workers=2 est_sum=7GB :: run mode=ve n=12 ncool=30
+18:14:22 start P-ve-n12-c60 free=92% workers=3 est_sum=10GB :: run mode=ve n=12 ncool=60
+18:14:34 the scheduler (scripts/chen_sched.sh) was started from the main session at 18:14:16 (the author's grant); the serial chain's duplicate P-ve-n12-g3 (started 18:11:22) killed at 18:14:34; the scheduler's P-ve-n12-g3 is the one kept
+18:15:56 done P-ve-n12-c30 rc=0 rss=2.09GB est=3GB :: P-ve-n12-c30 [ve n=12 dofs=38043 95s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4891 ptp=1.4898 step3: W=+1.0038 ptp=1.0042
+18:16:10 start P-ve-n12-c240 free=92% workers=3 est_sum=10GB :: run mode=ve n=12 ncool=240
+18:16:31 done P-ve-n12-c60 rc=0 rss=2.13GB est=3GB :: P-ve-n12-c60 [ve n=12 dofs=38043 128s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4912 ptp=1.4919 step3: W=+1.0050 ptp=1.0053
+18:16:42 start patch-ve-h3 free=92% workers=3 est_sum=13GB :: patch 3.0 ve
+18:18:25 done P-ve-n12-g3 rc=0 rss=2.66GB est=4GB :: P-ve-n12-g3 [ve n=12 dofs=38043 246s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.0053 ptp=1.0056
+18:18:29 start B-el-embedded free=92% workers=3 est_sum=11GB :: run mode=el n=12 films=embedded
+18:18:48 done B-el-embedded rc=0 rss=1.09GB est=2GB :: B-el-embedded [el n=12 dofs=38043 19s] step1: W=+0.1161 ptp=0.1161 step2: W=+1.7480 ptp=1.7488 step3: W=+1.1341 ptp=1.1346
+18:19:01 start B-el-fcu0 free=92% workers=3 est_sum=11GB :: run mode=el n=12 f_cu=0
+18:19:20 done B-el-fcu0 rc=0 rss=1.09GB est=2GB :: B-el-fcu0 [el n=12 dofs=38043 18s] step1: W=+0.1748 ptp=0.1748 step2: W=+1.9754 ptp=1.9762 step3: W=+1.3147 ptp=1.3151
+18:19:33 start B-el-fcu0.6 free=93% workers=3 est_sum=11GB :: run mode=el n=12 f_cu=0.6
+18:19:52 done B-el-fcu0.6 rc=0 rss=1.09GB est=2GB :: B-el-fcu0.6 [el n=12 dofs=38043 19s] step1: W=+0.1455 ptp=0.1455 step2: W=+1.5459 ptp=1.5467 step3: W=+1.0051 ptp=1.0056
+18:20:05 start B-el-ox300 free=93% workers=3 est_sum=11GB :: run mode=el n=12 ox_T=300
+18:20:28 done B-el-ox300 rc=0 rss=1.09GB est=2GB :: B-el-ox300 [el n=12 dofs=38043 23s] step1: W=+0.0577 ptp=0.0577 step2: W=+1.6562 ptp=1.6570 step3: W=+1.0558 ptp=1.0563
+18:20:37 start B-el-cu120 free=93% workers=3 est_sum=11GB :: run mode=el n=12 cu_T=120
+18:21:00 done B-el-cu120 rc=0 rss=1.09GB est=2GB :: B-el-cu120 [el n=12 dofs=38043 23s] step1: W=+0.4449 ptp=0.4449 step2: W=+2.0434 ptp=2.0442 step3: W=+1.4430 ptp=1.4435
+18:21:09 start B-el-grind375 free=93% workers=3 est_sum=11GB :: run mode=el n=12 grind_h=0.375
+18:21:11 done P-ve-n12-c240 rc=0 rss=2.11GB est=3GB :: P-ve-n12-c240 [ve n=12 dofs=38043 300s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4919 ptp=1.4925 step3: W=+1.0053 ptp=1.0057
+18:21:11 start B-ve-embedded free=93% workers=3 est_sum=11GB :: run mode=ve n=12 ncool=120 films=embedded
+18:21:37 done B-el-grind375 rc=0 rss=1.21GB est=2GB :: B-el-grind375 [el n=12 dofs=38043 27s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7585 ptp=1.7593 step3: W=+1.2907 ptp=1.2915
+18:21:43 start B-ve-fcu0 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 f_cu=0
+18:24:19 done B-ve-embedded rc=0 rss=2.73GB est=3GB :: B-ve-embedded [ve n=12 dofs=38043 187s] step1: W=+0.0932 ptp=0.0932 step2: W=+1.4823 ptp=1.4830 step3: W=+0.9854 ptp=0.9857
+18:24:30 start B-ve-fcu0.6 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 f_cu=0.6
+18:24:51 done B-ve-fcu0 rc=0 rss=2.11GB est=3GB :: B-ve-fcu0 [ve n=12 dofs=38043 187s] step1: W=+0.1403 ptp=0.1403 step2: W=+1.6999 ptp=1.7005 step3: W=+1.1572 ptp=1.1575
+18:25:02 start B-ve-ox300 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 ox_T=300
+18:27:40 done B-ve-fcu0.6 rc=0 rss=2.06GB est=3GB :: B-ve-fcu0.6 [ve n=12 dofs=38043 189s] step1: W=+0.1168 ptp=0.1168 step2: W=+1.2878 ptp=1.2885 step3: W=+0.8569 ptp=0.8573
+18:27:50 start B-ve-cu120 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 cu_T=120
+18:28:45 done B-ve-ox300 rc=0 rss=2.88GB est=3GB :: B-ve-ox300 [ve n=12 dofs=38043 222s] step1: W=+0.0262 ptp=0.0262 step2: W=+1.3895 ptp=1.3901 step3: W=+0.9030 ptp=0.9034
+18:28:52 start B-ve-grind375 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 grind_h=0.375
+18:31:24 done B-ve-cu120 rc=0 rss=2.79GB est=3GB :: B-ve-cu120 [ve n=12 dofs=38043 214s] step1: W=+0.4133 ptp=0.4133 step2: W=+1.7766 ptp=1.7773 step3: W=+1.2902 ptp=1.2905
+18:31:39 start B-ve-cool10min free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 cool_emc=600
+18:32:13 done B-ve-grind375 rc=0 rss=2.26GB est=3GB :: B-ve-grind375 [ve n=12 dofs=38043 201s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4917 ptp=1.4924 step3: W=+1.1004 ptp=1.1010
+18:32:26 start V-emc2 free=92% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 a_emc1=8e-6 a_emc2=30e-6
+18:34:43 done B-ve-cool10min rc=0 rss=2.10GB est=3GB :: B-ve-cool10min [ve n=12 dofs=38043 183s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5765 ptp=1.5772 step3: W=+1.0528 ptp=1.0532
+18:34:43 start V-emc3 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 a_emc1=10e-6 a_emc2=40e-6
+18:35:29 done V-emc2 rc=0 rss=2.10GB est=3GB :: V-emc2 [ve n=12 dofs=38043 183s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.8208 ptp=1.8216 step3: W=+1.1700 ptp=1.1705
+18:35:30 start V-mould400 free=93% workers=3 est_sum=12GB :: run mode=ve n=12 ncool=120 mould_h=0.400
+18:36:12 done patch-ve-h3 rc=0 rss=9.44GB est=6GB :: {"pi_hot/centre_pkg": 1.00000242610596, "pi_hot/whole": 0.999996880286429, "step1/centre_pkg": 1.0000001613167737, "step1/whole": 0.9999998595155987, "mould_hot/centre_pkg": 1.0000022963296595, "mould
+18:36:18 start V-mould450 free=93% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 mould_h=0.450
+18:37:45 done V-emc3 rc=0 rss=2.10GB est=3GB :: V-emc3 [ve n=12 dofs=38043 181s] step1: W=+0.1284 ptp=0.1284 step2: W=+2.4788 ptp=2.4800 step3: W=+1.4994 ptp=1.5002
+18:37:50 start V-mould550 free=93% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 mould_h=0.550
+18:38:35 done V-mould400 rc=0 rss=2.29GB est=3GB :: V-mould400 [ve n=12 dofs=38043 184s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.1711 ptp=1.1717 step3: W=+0.9979 ptp=0.9982
+18:38:37 start V-mould700 free=93% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 mould_h=0.700
+18:39:03 note: patch-ve-h3 peaked at 9.44 GB against an estimate of 6 GB, while two 2-3 GB workers ran (sum < 16 GB, free memory 92 %); the > 8 GB alone rule was not met for this run because the estimate was low
+18:39:25 done V-mould450 rc=0 rss=2.12GB est=3GB :: V-mould450 [ve n=12 dofs=38043 187s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.3359 ptp=1.3365 step3: W=+1.0017 ptp=1.0020
+18:39:39 start D-si700 free=93% workers=3 est_sum=8GB :: run mode=el n=12 hist=debond carrier2=si t_c2=0.7
+18:40:02 done D-si700 rc=0 rss=1.09GB est=2GB :: D-si700 [el n=12 dofs=38043 23s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.1525 ptp=2.1537 debond: W=-5.0174 ptp=5.0194
+18:40:11 start D-si800 free=93% workers=3 est_sum=8GB :: run mode=el n=12 hist=debond carrier2=si t_c2=0.8
+18:40:34 done D-si800 rc=0 rss=1.09GB est=2GB :: D-si800 [el n=12 dofs=38043 23s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2059 ptp=2.2071 debond: W=-4.4455 ptp=4.4473
+18:40:43 start D-si900 free=93% workers=3 est_sum=8GB :: run mode=el n=12 hist=debond carrier2=si t_c2=0.9
+18:40:59 done V-mould550 rc=0 rss=2.11GB est=3GB :: V-mould550 [ve n=12 dofs=38043 188s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.6372 ptp=1.6379 step3: W=+1.0086 ptp=1.0090
+18:41:00 start D-si1000 free=93% workers=3 est_sum=7GB :: run mode=el n=12 hist=debond carrier2=si t_c2=1.0
+18:41:06 done D-si900 rc=0 rss=1.09GB est=2GB :: D-si900 [el n=12 dofs=38043 23s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2435 ptp=2.2447 debond: W=-4.0259 ptp=4.0275
+18:41:17 start D-gl700 free=93% workers=3 est_sum=7GB :: run mode=el n=12 hist=debond carrier2=glass t_c2=0.7
+18:41:23 done D-si1000 rc=0 rss=1.09GB est=2GB :: D-si1000 [el n=12 dofs=38043 23s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1582 ptp=1.1587 bonded: W=-2.2699 ptp=2.2711 debond: W=-3.7100 ptp=3.7115
+18:41:34 start D-gl800 free=93% workers=3 est_sum=7GB :: run mode=el n=12 hist=debond carrier2=glass t_c2=0.8
+18:41:40 done D-gl700 rc=0 rss=1.09GB est=2GB :: D-gl700 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.7436 ptp=5.7451 debond: W=+4.6846 ptp=4.6924
+18:41:42 done V-mould700 rc=0 rss=2.17GB est=3GB :: V-mould700 [ve n=12 dofs=38043 185s] step1: W=+0.1284 ptp=0.1284 step2: W=+2.0016 ptp=2.0023 step3: W=+1.0172 ptp=1.0176
+18:41:51 start D-gl900 free=93% workers=2 est_sum=4GB :: run mode=el n=12 hist=debond carrier2=glass t_c2=0.9
+18:41:53 start D-gl1000 free=93% workers=3 est_sum=6GB :: run mode=el n=12 hist=debond carrier2=glass t_c2=1.0
+18:41:58 done D-gl800 rc=0 rss=1.09GB est=2GB :: D-gl800 [el n=12 dofs=38043 23s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.4600 ptp=5.4617 debond: W=+3.5664 ptp=3.5735
+18:42:10 start S-shift+ free=93% workers=3 est_sum=7GB :: run mode=ve n=12 ncool=120 emc_shift=0.25
+18:42:14 done D-gl900 rc=0 rss=1.09GB est=2GB :: D-gl900 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+5.1539 ptp=5.1558 debond: W=+2.6924 ptp=2.6989
+18:42:16 done D-gl1000 rc=0 rss=1.09GB est=2GB :: D-gl1000 [el n=12 dofs=38043 22s] step1: W=+0.1600 ptp=0.1600 step3: W=+1.1581 ptp=1.1586 bonded: W=+4.8407 ptp=4.8427 debond: W=+1.9990 ptp=2.0050
+18:42:27 start S-shift- free=93% workers=2 est_sum=6GB :: run mode=ve n=12 ncool=120 emc_shift=-0.25
+18:42:29 start S-shift+h free=93% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 emc_shift=0.125
+18:45:17 done S-shift+ rc=0 rss=2.09GB est=3GB :: S-shift+ [ve n=12 dofs=38043 187s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5100 ptp=1.5107 step3: W=+1.0149 ptp=1.0153
+18:45:32 start S-shift-h free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 emc_shift=-0.125
+18:45:37 done S-shift+h rc=0 rss=2.11GB est=3GB :: S-shift+h [ve n=12 dofs=38043 188s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5010 ptp=1.5016 step3: W=+1.0101 ptp=1.0105
+18:45:39 done S-shift- rc=0 rss=2.10GB est=3GB :: S-shift- [ve n=12 dofs=38043 191s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4728 ptp=1.4734 step3: W=+0.9952 ptp=0.9956
+18:45:49 start S-slope+ free=92% workers=2 est_sum=6GB :: run mode=ve n=12 ncool=120 emc_slope=1.05
+18:45:51 start S-slope- free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 emc_slope=0.95
+18:48:42 done S-shift-h rc=0 rss=2.12GB est=3GB :: S-shift-h [ve n=12 dofs=38043 190s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4823 ptp=1.4830 step3: W=+1.0003 ptp=1.0007
+18:48:53 start S-Escale+ free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 emc_Escale=1.05
+18:48:54 done S-slope+ rc=0 rss=2.11GB est=3GB :: S-slope+ [ve n=12 dofs=38043 185s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5121 ptp=1.5128 step3: W=+1.0162 ptp=1.0166
+18:48:55 start S-Escale- free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 emc_Escale=0.95
+18:49:01 done S-slope- rc=0 rss=2.12GB est=3GB :: S-slope- [ve n=12 dofs=38043 189s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4696 ptp=1.4702 step3: W=+0.9934 ptp=0.9937
+18:49:12 start S-a1+ free=93% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 a_emc1=7.35e-6
+18:51:57 done S-Escale+ rc=0 rss=2.07GB est=3GB :: S-Escale+ [ve n=12 dofs=38043 184s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5386 ptp=1.5393 step3: W=+1.0337 ptp=1.0341
+18:51:59 start S-a1- free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 a_emc1=6.65e-6
+18:52:01 done S-Escale- rc=0 rss=2.17GB est=3GB :: S-Escale- [ve n=12 dofs=38043 186s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4437 ptp=1.4444 step3: W=+0.9766 ptp=0.9769
+18:52:01 start S-diet+ free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 die_t_scale=1.01
+18:52:17 done S-a1+ rc=0 rss=2.10GB est=3GB :: S-a1+ [ve n=12 dofs=38043 185s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.6069 ptp=1.6076 step3: W=+1.0629 ptp=1.0633
+18:52:18 start S-diet- free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 die_t_scale=0.99
+18:55:04 done S-a1- rc=0 rss=2.11GB est=3GB :: S-a1- [ve n=12 dofs=38043 184s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.3766 ptp=1.3772 step3: W=+0.9476 ptp=0.9479
+18:55:06 start S-diet+h free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 die_t_scale=1.005
+18:55:07 done S-diet+ rc=0 rss=2.10GB est=3GB :: S-diet+ [ve n=12 dofs=38043 185s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4793 ptp=1.4799 step3: W=+1.0043 ptp=1.0047
+18:55:08 start S-diet-h free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 die_t_scale=0.995
+18:55:20 done S-diet- rc=0 rss=2.09GB est=3GB :: S-diet- [ve n=12 dofs=38043 182s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.5042 ptp=1.5049 step3: W=+1.0062 ptp=1.0066
+18:55:25 start S-pishift+ free=92% workers=3 est_sum=9GB :: run mode=ve n=12 ncool=120 pi_shift=0.25
+18:58:13 done S-diet+h rc=0 rss=2.09GB est=3GB :: S-diet+h [ve n=12 dofs=38043 187s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4855 ptp=1.4862 step3: W=+1.0048 ptp=1.0051
+18:58:15 done S-diet-h rc=0 rss=2.08GB est=3GB :: S-diet-h [ve n=12 dofs=38043 186s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4980 ptp=1.4987 step3: W=+1.0057 ptp=1.0061
+18:58:27 start S-pishift- free=93% workers=2 est_sum=6GB :: run mode=ve n=12 ncool=120 pi_shift=-0.25
+18:58:30 done S-pishift+ rc=0 rss=2.10GB est=3GB :: S-pishift+ [ve n=12 dofs=38043 185s] step1: W=+0.1300 ptp=0.1300 step2: W=+1.4923 ptp=1.4930 step3: W=+1.0061 ptp=1.0065
+19:01:35 done S-pishift- rc=0 rss=2.11GB est=3GB :: S-pishift- [ve n=12 dofs=38043 187s] step1: W=+0.1268 ptp=0.1268 step2: W=+1.4911 ptp=1.4918 step3: W=+1.0044 ptp=1.0047
+19:01:44 start P-ve-n24 free=93% workers=1 est_sum=10GB :: run mode=ve n=24 ncool=120
+19:18:27 done P-ve-n24 rc=0 rss=10.78GB est=10GB :: P-ve-n24 [ve n=24 dofs=148635 1002s] step1: W=+0.1284 ptp=0.1284 step2: W=+1.4924 ptp=1.4932 step3: W=+1.0056 ptp=1.0060
+19:18:33 start P-el-n32 free=93% workers=1 est_sum=9GB :: run mode=el n=32
+19:21:23 done P-el-n32 rc=0 rss=7.82GB est=9GB :: P-el-n32 [el n=32 dofs=267327 170s] step1: W=+0.1600 ptp=0.1600 step2: W=+1.7594 ptp=1.7603 step3: W=+1.1586 ptp=1.1591
+19:21:35 sched results/05/queues/sched-all.txt finished

@@ -1,0 +1,17 @@
+# sensitivities, VE n = 12, central differences (base: P-ve-n12)
+S-shift+ mode=ve n=12 ncool=120 emc_shift=0.25
+S-shift- mode=ve n=12 ncool=120 emc_shift=-0.25
+S-shift+h mode=ve n=12 ncool=120 emc_shift=0.125
+S-shift-h mode=ve n=12 ncool=120 emc_shift=-0.125
+S-slope+ mode=ve n=12 ncool=120 emc_slope=1.05
+S-slope- mode=ve n=12 ncool=120 emc_slope=0.95
+S-Escale+ mode=ve n=12 ncool=120 emc_Escale=1.05
+S-Escale- mode=ve n=12 ncool=120 emc_Escale=0.95
+S-a1+ mode=ve n=12 ncool=120 a_emc1=7.35e-6
+S-a1- mode=ve n=12 ncool=120 a_emc1=6.65e-6
+S-diet+ mode=ve n=12 ncool=120 die_t_scale=1.01
+S-diet- mode=ve n=12 ncool=120 die_t_scale=0.99
+S-diet+h mode=ve n=12 ncool=120 die_t_scale=1.005
+S-diet-h mode=ve n=12 ncool=120 die_t_scale=0.995
+S-pishift+ mode=ve n=12 ncool=120 pi_shift=0.25
+S-pishift- mode=ve n=12 ncool=120 pi_shift=-0.25

@@ -1,0 +1,11 @@
+16:38:08 start P-h12.5
+16:45:43 end P-h12.5 rc=0          14959001600  maximum resident set size
+16:45:43 start paper-actual-h12.5
+16:50:00 end paper-actual-h12.5 rc=0          14956937216  maximum resident set size
+16:50:00 start paper-eqref-h12.5
+16:54:16 end paper-eqref-h12.5 rc=0          14956986368  maximum resident set size
+16:54:16 start paper-avgref-h12.5
+16:58:32 end paper-avgref-h12.5 rc=0          14956871680  maximum resident set size
+16:58:32 start P-h12.5-dielcte0
+17:06:08 end P-h12.5-dielcte0 rc=0          14959263744  maximum resident set size
+17:06:08 queue done

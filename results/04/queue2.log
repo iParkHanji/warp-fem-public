@@ -1,0 +1,10 @@
+17:06:17 start gradients
+17:19:50 end gradients rc=0           9475850240  maximum resident set size
+17:19:50 start solver-diag
+17:22:22 end solver-diag rc=0           8096415744  maximum resident set size
+17:22:22 start blender still
+17:22:23 end blender still rc=0
+17:22:23 start blender frames
+17:23:15 end blender frames rc=0      360 frames
+17:23:17 end ffmpeg rc=0 -rw-r--r--@ 1 user  staff  808706 Nov 15 17:23 viz/hu-process.mp4
+17:23:17 queue2 done

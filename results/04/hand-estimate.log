@@ -1,0 +1,9 @@
+P             step 1: Stoney kappa -2.0324e-03 1/m, D     -215.9 um | laminate kappa -2.0236e-03 1/m (R = 494.2 m), D     -215.0 um | FE D     -215.0 um (P h=12.5 (regions; step 1 has no RM)) | sum N = -40.5 N/m
+P             step 5: Stoney kappa +1.1473e-01 1/m, D   +12190.3 um | laminate kappa +1.1543e-01 1/m (R = 8.7 m), D   +12264.5 um | FE D   +12314.9 um (P-whole h=25) | sum N = +2284.1 N/m
+paper-actual  step 1: Stoney kappa -8.1209e-04 1/m, D      -86.3 um | laminate kappa -8.0972e-04 1/m (R = 1235.0 m), D      -86.0 um | FE D      -86.0 um (paper-actual h=12.5) | sum N = -16.2 N/m
+paper-actual  step 5: Stoney kappa +2.7093e-01 1/m, D   +28786.4 um | laminate kappa +2.7192e-01 1/m (R = 3.7 m), D   +28891.4 um | FE D   +28890.1 um (paper-actual-whole h=25) | sum N = +5393.7 N/m
+dielectric film stress at 25 C (cured 230 C on 3.8 ppm/K glass): 62.7 MPa; RP1 alone: N = 570.8 N/m, Stoney corner deflection 3047 um
+gravity on a flat support (own 1-D estimate), step 2: kappa0 0.0268 1/m, overhang 136 mm, edge lift 125 um (free bowl corner 2850 um, measured D 41.83 um)
+gravity on a flat support (own 1-D estimate), step 3: kappa0 0.0624 1/m, overhang 208 mm, edge lift 675 um (free bowl corner 6631 um, measured D 30.36 um)
+gravity on a flat support (own 1-D estimate), step 4: kappa0 0.0903 1/m, overhang 250 mm, edge lift 1414 um (free bowl corner 9598 um, measured D 161.73 um)
+gravity on a flat support (own 1-D estimate), step 5: kappa0 0.1192 1/m, overhang 287 mm, edge lift 2461 um (free bowl corner 12662 um, measured D 459.75 um)

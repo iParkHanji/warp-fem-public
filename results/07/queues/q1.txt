@@ -1,0 +1,17 @@
+# verification (a): small-load limit, h = 10
+small-el-h10 mode=el h=10 alpha=1e-3 imp=0
+small-ve-h10 mode=ve h=10 alpha=1e-3 imp=0
+# verification (b): linear plate along P, h = 7.5
+lin-el-h7.5 mode=el h=7.5 linear=1 imp=0
+lin-ve-h7.5 mode=ve h=7.5 linear=1 imp=0
+# main: free + supports, h = 7.5
+nl-el-h7.5 mode=el h=7.5 supports=1 save=1
+nl-ve-h7.5 mode=ve h=7.5 supports=1 save=1
+# mesh study and checks
+nl-el-h15 mode=el h=15
+nl-el-h10 mode=el h=10 supports=1
+nl-el-h10-k10 mode=el h=10 supports=1 kc=100 kpin=1e6
+nl-ve-h15 mode=ve h=15
+nl-ve-h10 mode=ve h=10
+nl-ve-h10-c120 mode=ve h=10 ncool=120
+nl-el-h5 mode=el h=5

@@ -1,0 +1,3 @@
+# same-mesh linear partners for verification (a)
+lin-el-h10 mode=el h=10 linear=1 imp=0
+lin-ve-h10 mode=ve h=10 linear=1 imp=0

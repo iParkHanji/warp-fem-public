@@ -1,0 +1,6 @@
+2026-11-15 16:33:54 memguard start cap=28GB
+2026-11-15 16:41:36 memguard start cap=28GB
+2026-11-15 16:44:25 memguard start cap=36GB
+2026-11-15 19:57:34 memguard start cap=36GB until  pattern=(warp-fem/\.venv/bin/python|\.venv/bin/python scripts/(hu_|cheng_|bilayer|render|chen_))
+2026-11-15 19:57:48 note: guard started 19:57:34 runs until 02:57:34 (start line printed no end time; fixed in the script)
+2026-11-16 02:58:02 note: guard 19:57:34 ran its full 7 h (no kills after 19:57); at the end bash hit a parse error (exit 2, no 'memguard end' line) because memguard.sh was edited (d62d9d3, 20:06) while it ran; current script passes bash -n

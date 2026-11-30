@@ -1,0 +1,34 @@
+closed form kappa (1/mm) per stage: {"g360": "+0.0000000000e+00", "a_rel": "+7.6484989538e-07", "step1": "+1.9721698960e-06", "b_cure": "+7.6485017207e-07", "step2": "-2.3920224579e-05", "c_cure": "+5.1452159144e-05", "step3": "-5.4021054189e-05", "d_cure": "+6.2711314959e-05", "step4": "-7.8651322830e-05", "e_cure": "+6.8539910569e-05", "step5": "-1.0430036625e-04"}
+  h=  50 nzg=1 a_rel   kappa fit +7.64866824e-07 closed +7.64849895e-07 rel +2.21e-05 | D fem     -81.266 um, closed-form paraboloid     -81.265 um (rel +1.21e-05) | fit rms 1.2e-05 um
+  h=  50 nzg=1 step1   kappa fit +1.97222617e-06 closed +1.97216990e-06 rel +2.85e-05 | D fem    -209.546 um, closed-form paraboloid    -209.543 um (rel +1.53e-05) | fit rms 4.3e-05 um
+  h=  50 nzg=1 b_cure  kappa fit +7.64871668e-07 closed +7.64850172e-07 rel +2.81e-05 | D fem     -81.267 um, closed-form paraboloid     -81.265 um (rel +1.51e-05) | fit rms 1.6e-05 um
+  h=  50 nzg=1 step2   kappa fit -2.39209896e-05 closed -2.39202246e-05 rel +3.20e-05 | D fem   +2541.569 um, closed-form paraboloid   +2541.524 um (rel +1.78e-05) | fit rms 7.9e-04 um
+  h=  50 nzg=1 c_cure  kappa fit +5.14536856e-05 closed +5.14521591e-05 rel +2.97e-05 | D fem   -5466.841 um, closed-form paraboloid   -5466.792 um (rel +8.90e-06) | fit rms 2.2e-03 um
+  h=  50 nzg=1 step3   kappa fit -5.40222568e-05 closed -5.40210542e-05 rel +2.23e-05 | D fem   +5739.798 um, closed-form paraboloid   +5739.737 um (rel +1.07e-05) | fit rms 3.2e-03 um
+  h=  50 nzg=1 d_cure  kappa fit +6.27128633e-05 closed +6.27113150e-05 rel +2.47e-05 | D fem   -6663.107 um, closed-form paraboloid   -6663.077 um (rel +4.44e-06) | fit rms 4.1e-03 um
+  h=  50 nzg=1 step4   kappa fit -7.86516511e-05 closed -7.86513228e-05 rel +4.17e-06 | D fem   +8356.699 um, closed-form paraboloid   +8356.703 um (rel -4.42e-07) | fit rms 5.9e-03 um
+  h=  50 nzg=1 e_cure  kappa fit +6.85402027e-05 closed +6.85399106e-05 rel +4.26e-06 | D fem   -7282.314 um, closed-form paraboloid   -7282.365 um (rel -7.03e-06) | fit rms 5.5e-03 um
+  h=  50 nzg=1 step5   kappa fit -1.04299507e-04 closed -1.04300366e-04 rel -8.24e-06 | D fem  +11081.823 um, closed-form paraboloid  +11081.914 um (rel -8.20e-06) | fit rms 8.8e-03 um
+== h=50.0 nzg=1 dofs 17955 20.5 s, worst |kappa rel err| 3.20e-05
+  h=  25 nzg=1 a_rel   kappa fit +7.64864092e-07 closed +7.64849895e-07 rel +1.86e-05 | D fem     -81.266 um, closed-form paraboloid     -81.265 um (rel +9.28e-06) | fit rms 1.6e-05 um
+  h=  25 nzg=1 step1   kappa fit +1.97219947e-06 closed +1.97216990e-06 rel +1.50e-05 | D fem    -209.545 um, closed-form paraboloid    -209.543 um (rel +7.11e-06) | fit rms 5.4e-05 um
+  h=  25 nzg=1 b_cure  kappa fit +7.64861425e-07 closed +7.64850172e-07 rel +1.47e-05 | D fem     -81.266 um, closed-form paraboloid     -81.265 um (rel +7.01e-06) | fit rms 2.1e-05 um
+  h=  25 nzg=1 step2   kappa fit -2.39206288e-05 closed -2.39202246e-05 rel +1.69e-05 | D fem   +2541.545 um, closed-form paraboloid   +2541.524 um (rel +8.32e-06) | fit rms 8.1e-04 um
+  h=  25 nzg=1 c_cure  kappa fit +5.14530200e-05 closed +5.14521591e-05 rel +1.67e-05 | D fem   -5466.796 um, closed-form paraboloid   -5466.792 um (rel +7.95e-07) | fit rms 1.6e-03 um
+  h=  25 nzg=1 step3   kappa fit -5.40225549e-05 closed -5.40210542e-05 rel +2.78e-05 | D fem   +5739.806 um, closed-form paraboloid   +5739.737 um (rel +1.20e-05) | fit rms 2.8e-03 um
+  h=  25 nzg=1 d_cure  kappa fit +6.27131213e-05 closed +6.27113150e-05 rel +2.88e-05 | D fem   -6663.113 um, closed-form paraboloid   -6663.077 um (rel +5.31e-06) | fit rms 3.3e-03 um
+  h=  25 nzg=1 step4   kappa fit -7.86533444e-05 closed -7.86513228e-05 rel +2.57e-05 | D fem   +8356.780 um, closed-form paraboloid   +8356.703 um (rel +9.15e-06) | fit rms 5.3e-03 um
+  h=  25 nzg=1 e_cure  kappa fit +6.85415418e-05 closed +6.85399106e-05 rel +2.38e-05 | D fem   -7282.378 um, closed-form paraboloid   -7282.365 um (rel +1.66e-06) | fit rms 4.5e-03 um
+  h=  25 nzg=1 step5   kappa fit -1.04302590e-04 closed -1.04300366e-04 rel +2.13e-05 | D fem  +11081.970 um, closed-form paraboloid  +11081.914 um (rel +5.06e-06) | fit rms 8.4e-03 um
+== h=25.0 nzg=1 dofs 51975 158.5 s, worst |kappa rel err| 2.88e-05
+  h=  25 nzg=2 a_rel   kappa fit +7.64880626e-07 closed +7.64849895e-07 rel +4.02e-05 | D fem     -81.268 um, closed-form paraboloid     -81.265 um (rel +3.22e-05) | fit rms 7.2e-05 um
+  h=  25 nzg=2 step1   kappa fit +1.97223234e-06 closed +1.97216990e-06 rel +3.17e-05 | D fem    -209.549 um, closed-form paraboloid    -209.543 um (rel +2.71e-05) | fit rms 2.2e-04 um
+  h=  25 nzg=2 b_cure  kappa fit +7.64874376e-07 closed +7.64850172e-07 rel +3.16e-05 | D fem     -81.268 um, closed-form paraboloid     -81.265 um (rel +2.72e-05) | fit rms 8.3e-05 um
+  h=  25 nzg=2 step2   kappa fit -2.39212898e-05 closed -2.39202246e-05 rel +4.45e-05 | D fem   +2541.612 um, closed-form paraboloid   +2541.524 um (rel +3.46e-05) | fit rms 2.9e-03 um
+  h=  25 nzg=2 c_cure  kappa fit +5.14542306e-05 closed +5.14521591e-05 rel +4.03e-05 | D fem   -5466.949 um, closed-form paraboloid   -5466.792 um (rel +2.87e-05) | fit rms 5.9e-03 um
+  h=  25 nzg=2 step3   kappa fit -5.40247219e-05 closed -5.40210542e-05 rel +6.79e-05 | D fem   +5740.000 um, closed-form paraboloid   +5739.737 um (rel +4.58e-05) | fit rms 8.2e-03 um
+  h=  25 nzg=2 d_cure  kappa fit +6.27158423e-05 closed +6.27113150e-05 rel +7.22e-05 | D fem   -6663.375 um, closed-form paraboloid   -6663.077 um (rel +4.47e-05) | fit rms 9.3e-03 um
+  h=  25 nzg=2 step4   kappa fit -7.86559668e-05 closed -7.86513228e-05 rel +5.90e-05 | D fem   +8357.045 um, closed-form paraboloid   +8356.703 um (rel +4.09e-05) | fit rms 1.4e-02 um
+  h=  25 nzg=2 e_cure  kappa fit +6.85441193e-05 closed +6.85399106e-05 rel +6.14e-05 | D fem   -7282.649 um, closed-form paraboloid   -7282.365 um (rel +3.89e-05) | fit rms 1.3e-02 um
+  h=  25 nzg=2 step5   kappa fit -1.04305714e-04 closed -1.04300366e-04 rel +5.13e-05 | D fem  +11082.322 um, closed-form paraboloid  +11081.914 um (rel +3.68e-05) | fit rms 2.2e-02 um
+== h=25.0 nzg=2 dofs 56925 146.3 s, worst |kappa rel err| 7.22e-05
