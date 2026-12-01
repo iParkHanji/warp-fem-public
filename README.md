@@ -33,6 +33,7 @@ Reports are in `results/`; the campaign number is the prefix. The numbering has 
 | 12 | Campaign 11's robustness rule under joint variation of the assumed inputs | `12-joint-settings.md`, `12-protocol.md` |
 | 13 | The 09 twin with a truth that is not the fit's own discretisation | `13-twin-independent-truth.md`, `13-protocol.md`, `13-amendment-A1.md` |
 | 14 | Input and referent uncertainty for the Cheng [2] (03) and Hu [3] (04) comparisons: ranges for every input, propagation, and measured intervals | `14-uncertainty-03-04.md`, `14-protocol.md`, `14-protocol-A1.md`, `14-protocol-A2.md` |
+| 15 | Input and referent uncertainty for the Chen [4] (05) and Annex 71 [1] (11) comparisons: ranges for every input, propagation, and measured intervals. Parts 15A (05) and 15C (11); part 15B (campaign 10) is not in this release | `15A-uncertainty-05.md`, `15A-protocol.md`, `15A-protocol-A1.md`, `15C-uncertainty-11.md`, `15C-protocol.md`, `15C-protocol-A1.md`, `15C-protocol-A2.md` |
 | - | Discretisation error (GCI) of the stored mesh studies | `gci-mesh-studies.md` |
 
 `MODELLING-APPROACHES.md` is a reference for choosing a model class and method. `scripts/` holds the models and run

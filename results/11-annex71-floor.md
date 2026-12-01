@@ -191,3 +191,20 @@ Git-ignored (CC BY-SA data and everything derived from them): `results/11/privat
 ## References
 
 [1] M. Kersken and P. Strachan, "Twin House Experiment IEA EBC Annex 71 Validation of Building Energy Simulation Tools - Specifications and dataset," Fordatis, Fraunhofer-Gesellschaft, 2020. [Online]. Available: https://doi.org/10.24406/fordatis/76.2 (handle: https://fordatis.fraunhofer.de/handle/fordatis/161.2)
+
+## Post-hoc note, 2026-12-01: input and referent uncertainty (campaign 15, part 15C)
+
+Added after campaign 15, part 15C (`results/15C-uncertainty-11.md`; protocol `results/15C-protocol.md` with amendments A1 and A2).
+Nothing above is edited, and the verdicts under `results/11-protocol.md` stand.
+
+- **P2 and P3 are not shown to be model form.** 15C gave every one of 34 inputs a range (4 stated by the sources, 1 estimated from a
+  cited source, 29 assumed) and the measured channels the sensor accuracies of the specification, with the heat channel's
+  off-reading bracketed by three data scenarios. All 19 quantities (heat total, mean return temperature, mean downward flux, the two
+  step changes and the 14 daily heats) are "consistent" under 15C's hashed rule and under its amendment A2, with k* at most 0.07
+  (A2 0.17), and an actual run reaches every measured interval. The return temperature closes with one assumed input at one end
+  (pipe length 103 m); the downward flux needs combinations and rests largely on the stated items (the flux sensor's stated
+  accuracy, ±0.46 W/m2, and the sheet's 4 to 29 mm levelling fill).
+- **So the closing statement of sec. 12, that the downward heat loss is the part to fix first, is not established; it is not refuted
+  either.** The intervals are wide (heat ±25 to 30 %) and mostly from assumed ranges, so "consistent" means "not excluded".
+- The 0.3 % agreement of the heat total stays tied to the heat channel's off-reading (sec. 11): under the three data scenarios
+  the measured total ranges from 185.35 to 208.00 kWh.

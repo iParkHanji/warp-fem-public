@@ -8,3 +8,6 @@ results/12/private/
 results/11B/private/
 # Campaign 14: downloaded public papers and figure crops stay out of git.
 results/14/private/
+# Campaign 15: per-day and per-interval data, downloaded files and run records of parts 15A and 15C stay out of git.
+results/15A/private/
+results/15C/private/

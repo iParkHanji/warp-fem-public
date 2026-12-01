@@ -14,7 +14,7 @@ Check with, for example: `awk 'NF>=2 && length($1)==64 {print $1"  "$2}' results
 
 Every hashed protocol and amendment (all `*-protocol*.md` and `*amendment*.md` files named in a record) still matches its recorded hash.
 
-Eight hashed scripts of campaigns 03 to 13 no longer match (campaign 14 is in its own section at the end). This is accepted. In each of them only the path lines changed (plus one added line that defines the repository root from `__file__`, where a Python path needed it): a hard-coded absolute path to the
+Eight hashed scripts of campaigns 03 to 13 no longer match (campaigns 14 and 15 are in their own sections at the end). This is accepted. In each of them only the path lines changed (plus one added line that defines the repository root from `__file__`, where a Python path needed it): a hard-coded absolute path to the
 author's machine was replaced by a path computed from the script's own location (`sys.path.insert(0, ...)`, `cd ...`). No rule,
 threshold or formula was changed. `scripts/gci_mesh.py` is the one exception to "only path lines": in addition, the block that read
 campaign 10's stored results was removed, because campaign 10 is not part of this release.
@@ -59,3 +59,53 @@ Records: `results/14/protocol.sha256`, `protocol-A1.sha256`, `protocol-A2.sha256
 | `scripts/uq14_pool.py` | `abdd21ac3d4b5f249facd0e4d720cbebabe16edecae1b7518190ddf546665399` | `abdd21ac3d4b5f249facd0e4d720cbebabe16edecae1b7518190ddf546665399` | `bd58e8ef9f521580241832247fee41f1228470d915d20b83ffaf89e82b02e750` |
 | `scripts/uq14_verify.py` | `85b9d3cfafb043b4835660beaff4ba1487e31da868eb161fae172396edda2ca7` | `85b9d3cfafb043b4835660beaff4ba1487e31da868eb161fae172396edda2ca7` | `d599a989596db0b73ee1c79b64b05c2435dbabd23c2901574391c45b34cb7ff8` |
 | `scripts/uq14_worker.py` | `a249b7e8ba32275c5ec6c29923e7fc6f7812cabdb7aefffde7e539e4649817a7` | `a249b7e8ba32275c5ec6c29923e7fc6f7812cabdb7aefffde7e539e4649817a7` | `4ea08ae29f02494c4a2f4b02f665d3e72f8bfefe1563ea09c9abb3d1d63bf1f2` |
+
+## Campaign 15 (parts 15A and 15C)
+
+Records: `results/15A/protocol.sha256`, `results/15A/protocol-A1.sha256`, `results/15C/protocol.sha256`, `results/15C/protocol-A1.sha256`,
+`results/15C/protocol-A2.sha256`, unchanged. Part 15B (campaign 10) is not in this release. The 15A records each hold the hash of the protocol text (the A1 record of
+`results/15A-protocol-A1.md`) and the hashes of the 11 `scripts/uq15a_*` files; both 15A records name the same script hashes. The 15C protocol record holds the
+hash of its text and of 10 scripts; the A1 record only the hash of the amendment text; the A2 record the hash of its text and of `uq15c_a2.py` and `uq15c_phase2.sh` (the
+phase-2 driver was changed by A2, so the table uses the A2 record for these two and the protocol record for the other nine).
+
+- The five protocol and amendment texts (`results/15A-protocol.md`, `15A-protocol-A1.md`, `results/15C-protocol.md`, `15C-protocol-A1.md`, `15C-protocol-A2.md`) are byte-identical to the originals and match their records.
+- Private source now against the latest record: 15C, all 11 scripts match. 15A, 10 of 11 match; `scripts/uq15a_chart.py` does not (record `1db9f4f6…`, source now `d46dfbc1…`): it was edited after the hash.
+  The 15A report discloses this edit (`results/15A-uncertainty-05.md`, section 3: "`uq15a_chart.py` was edited after the hash (the chart label for the failed plate runs; presentation only)", with the new hash prefix);
+  the chart script only draws `viz/15A-intervals.png` from the stored results; the verdicts come from `uq15a_analyze.py` and `uq15a_logic.py`, which match their records.
+- In this release, 9 of the 11 15A scripts and 6 of the 11 15C scripts were edited so that they find the repository from their own location (`_REPO`, shell scripts `cd "$(dirname "$0")/.."`),
+  and in the two chart scripts the docstring no longer names a private virtual environment. Only those path and docstring lines changed; no rule, threshold or formula.
+  Byte-identical to the private source and matching the latest record: `uq15a_inputs.py`, `uq15a_logic.py`, `uq15c_a2.py`, `uq15c_inputs.py`, `uq15c_model.py`, `uq15c_quant.py`, `uq15c_worker.py`.
+  Of the edited scripts, the record check fails in this release for all of them (they match the record in the private source, except `uq15a_chart.py`, which already failed there).
+- `results/15C/private/` and `results/15A/private/` are not published; 15C's `uq15c_analyze.py` and `uq15c_verify.py` read raw runs from there, so the 15C numbers cannot be rebuilt from this release. 15A's tables can (from `results/15A/runs/*.jsonl`).
+
+### 15A
+
+| File | In the latest record | Private source now | This release |
+|---|---|---|---|
+| `scripts/uq15a_analyze.py` | `18b796573e7a4cf9b3e74bb023e4d8ce8d99ad42b38ec8c92b8b56a6cac34e3a` | `18b796573e7a4cf9b3e74bb023e4d8ce8d99ad42b38ec8c92b8b56a6cac34e3a` | `3b74710fcd726cab0daba72e4c4f725bddcd6e74ede7479e592d66b8270f4c63` |
+| `scripts/uq15a_chart.py` | `1db9f4f6025c24b2c33bdbcb6d62fde2c636156b63453f3332af7c94d2a983bf` | `d46dfbc1bbb63370a25019349642497fc0b59fbd8e97fb874beefcff4ca19686` | `ae33444b969e6e9364b87189323b07b738472d3a5f4db7cc6f3dd0718a812489` |
+| `scripts/uq15a_chen.py` | `004c69693f479ce42c588d827f7074cd77d4425ecdaee975b4e8aca3eb33155f` | `004c69693f479ce42c588d827f7074cd77d4425ecdaee975b4e8aca3eb33155f` | `d1dad91c07d4547599e20179abc6703184d2c5cc2d2d716ee90f86ee21d5ffa0` |
+| `scripts/uq15a_inputs.py` | `a666d43710adba910e33bd7fcbc2f0dcb0164c9594b61c7fc56b26ea1a8a1e6a` | `a666d43710adba910e33bd7fcbc2f0dcb0164c9594b61c7fc56b26ea1a8a1e6a` | `a666d43710adba910e33bd7fcbc2f0dcb0164c9594b61c7fc56b26ea1a8a1e6a` |
+| `scripts/uq15a_logic.py` | `3427cbd44323eeee9cc46a3614acc2ba8aed3c44ddaefd34b796374803a9be61` | `3427cbd44323eeee9cc46a3614acc2ba8aed3c44ddaefd34b796374803a9be61` | `3427cbd44323eeee9cc46a3614acc2ba8aed3c44ddaefd34b796374803a9be61` |
+| `scripts/uq15a_phase2.sh` | `ab157a742f36527d55ab60d9319cdb7154bb238023530c528667611077803e62` | `ab157a742f36527d55ab60d9319cdb7154bb238023530c528667611077803e62` | `45f6f537e5dcef9008e2ce9ad531b597c45bce9056d7e84df420a422331cb233` |
+| `scripts/uq15a_plan.py` | `843cf1a203d40572d3c1e2bec53ee4616c442ae707546198c3d02bfe50ebd490` | `843cf1a203d40572d3c1e2bec53ee4616c442ae707546198c3d02bfe50ebd490` | `ba8dfce9cbbe90ed24ff11f1a1cd0b8c863ca88f1ae195c30507f85191d7d043` |
+| `scripts/uq15a_plumb.py` | `70a670d2512ef0495b4ae71ec2541762486192ad55f6bac69b42bf2a0edcc20e` | `70a670d2512ef0495b4ae71ec2541762486192ad55f6bac69b42bf2a0edcc20e` | `4489e0dba30700541e842cf4cbf9ce45e6195e01021725daaa51116a06bbd0bf` |
+| `scripts/uq15a_pool.py` | `0eebe09902a2f61fb49c6a9e04793f206b9a05317389a24036071ebb472d8a9b` | `0eebe09902a2f61fb49c6a9e04793f206b9a05317389a24036071ebb472d8a9b` | `bb4640859d850e6afd976ca7a6082b93c2e2e7ad359d44c851751150d31c0954` |
+| `scripts/uq15a_verify.py` | `e4da3cd378a9af3dd67d05c999e4834bd1177a60bb42f9eb8c670ce68ab8ebbb` | `e4da3cd378a9af3dd67d05c999e4834bd1177a60bb42f9eb8c670ce68ab8ebbb` | `dbdd1a3402dabb8864355bb8bc054c27eeb3aa45e8cfcb02e4c4e4fa40b33c02` |
+| `scripts/uq15a_worker.py` | `1e72538f72de77da3cbb6f12309016a77f6551692d045c9f3619ca10fb7bc04e` | `1e72538f72de77da3cbb6f12309016a77f6551692d045c9f3619ca10fb7bc04e` | `b7f378a69a2c94a9f6b274d7d94cefd42b0b1a3344538f1a23fbea3100ae8515` |
+
+### 15C
+
+| File | In the latest record | Private source now | This release |
+|---|---|---|---|
+| `scripts/uq15c_a2.py` | `f9a86edfeff21a0bf1cfd41521e74c4f6ee4587a8b2bfb76c93ddd3664705472` | `f9a86edfeff21a0bf1cfd41521e74c4f6ee4587a8b2bfb76c93ddd3664705472` | `f9a86edfeff21a0bf1cfd41521e74c4f6ee4587a8b2bfb76c93ddd3664705472` |
+| `scripts/uq15c_analyze.py` | `33dba6730e4cec3dcfe08e6e8d7e286bbbf6387f050fdfe1e4df38f014ccddfd` | `33dba6730e4cec3dcfe08e6e8d7e286bbbf6387f050fdfe1e4df38f014ccddfd` | `4cf1aec2185aaa83558c19fb432ea7210160696336eacb548e2cff29819999f4` |
+| `scripts/uq15c_chart.py` | `1962f5e71d40ad007574f94c944b2a193137d42fcf54f412bc24c9c2dd47bc46` | `1962f5e71d40ad007574f94c944b2a193137d42fcf54f412bc24c9c2dd47bc46` | `cde040952056bacbd6c014a50487824e17d041a0b4b8de95041b009f898a81cb` |
+| `scripts/uq15c_inputs.py` | `7a8a4bf4c48d1afead903dba7d77185fc8677dca3d7114f64f166e24699686f4` | `7a8a4bf4c48d1afead903dba7d77185fc8677dca3d7114f64f166e24699686f4` | `7a8a4bf4c48d1afead903dba7d77185fc8677dca3d7114f64f166e24699686f4` |
+| `scripts/uq15c_model.py` | `f8ecd0b82d4762b1d1b0118100ebef5c9082b56329cfac7abaa5e130f15b7eeb` | `f8ecd0b82d4762b1d1b0118100ebef5c9082b56329cfac7abaa5e130f15b7eeb` | `f8ecd0b82d4762b1d1b0118100ebef5c9082b56329cfac7abaa5e130f15b7eeb` |
+| `scripts/uq15c_phase2.sh` | `50e1bfd0e1bf61481daaa6f794525fd4614e44e6635e4fc83761b2bdfcecf773` | `50e1bfd0e1bf61481daaa6f794525fd4614e44e6635e4fc83761b2bdfcecf773` | `12a1e0160c8f540acd10d6ea99b968233e43493b9e526511689eeae12716b26a` |
+| `scripts/uq15c_plan.py` | `706894e515bf92adfa04cf9f89ecc390110b5fbbb81b5e32cd32ea25f4f4a241` | `706894e515bf92adfa04cf9f89ecc390110b5fbbb81b5e32cd32ea25f4f4a241` | `38de59a48271477d9021c2cce090a9d3ed019ce1edf71efcc5bbba359daa5d4e` |
+| `scripts/uq15c_pool.py` | `062d8917a5d7ccd94941c90aa29392c5a208326d68c43fbbb7a002cdc99d8ca1` | `062d8917a5d7ccd94941c90aa29392c5a208326d68c43fbbb7a002cdc99d8ca1` | `c3eb01c8667e190a2c9185b6e855b993c5b9b2622b164b81975285bb3ad7e972` |
+| `scripts/uq15c_quant.py` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` |
+| `scripts/uq15c_verify.py` | `4c1e0a6f3bf7bb0371745821daef11635e9f5ac5f07bfc5aba417144ef7ba934` | `4c1e0a6f3bf7bb0371745821daef11635e9f5ac5f07bfc5aba417144ef7ba934` | `6a2be75145aa76f6f4f91ec65a979663b3e4abe54caf51179a8590ab14b32b41` |
+| `scripts/uq15c_worker.py` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` |

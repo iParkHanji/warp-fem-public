@@ -11,13 +11,14 @@ Tools - Specifications and dataset," Fordatis, Fraunhofer-Gesellschaft, 2020, do
 Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/legalcode), read from the DataCite record of the DOI.
 
 The raw dataset is not in this repository. The following are adaptations of it (aggregated, compared with our model, and
-two model inputs of campaign 11B taken from the Annex 71 construction sheet) and are shared under CC BY-SA 4.0:
+two model inputs of campaign 11B taken from the Annex 71 construction sheet; campaign 15C uses the measured channels aggregated
+over the comparison period, the stated sensor accuracies and the off-reading scenarios as intervals) and are shared under CC BY-SA 4.0:
 
-- `results/11/`, `results/12/`, `results/11B/`
-- `results/11-*.md`, `results/11B-*.md`, `results/12-*.md`
-- `viz/site/annex71/`
+- `results/11/`, `results/12/`, `results/11B/`, `results/15C/`
+- `results/11-*.md`, `results/11B-*.md`, `results/12-*.md`, `results/15C-*.md`
+- `viz/site/annex71/`, `viz/15C-intervals.png`
 
-Each of the folders `results/11/`, `results/12/`, `results/11B/` and `viz/site/annex71/` has a `LICENSE-DATA.md`.
+Each of the folders `results/11/`, `results/12/`, `results/11B/`, `results/15C/` and `viz/site/annex71/` has a `LICENSE-DATA.md`.
 Changes made: the measurements were aggregated and compared with our model; no endorsement by the authors or by IEA EBC is implied.
 
 ## 2. CC BY 4.0 papers (values used with citation)
@@ -30,6 +31,8 @@ Licence of all three: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), 
 Material values are quoted with citation in the campaign reports. The figure images and a text extract of Chen et al. are in
 `results/05/paper/` (see the NOTICE file there). `results/14/r2-*.json` hold values read from Fig. 6 of Cheng et al. and Fig. 5
 of Hu et al. (CC BY 4.0); the figure images are not included. Changes: pixel readings converted to numbers.
+`results/15A-*.md` and `results/15A/` use values of Chen et al. (CC BY 4.0) as model inputs and compare with their measured
+values, quoted with citation; no figure image is added.
 
 ## 3. gmsh is not distributed
 

@@ -567,3 +567,21 @@ repeated run P-ve-n12-g3 and every value above are single-process results). Sum 
 [1] C. Chen, M. Su, R. Ma, Y. Zhou, J. Li, and L. Cao, "Investigation of Warpage for Multi-Die Fan-Out Wafer-Level Packaging Process," *Materials*, vol. 15, no. 5, Art. no. 1683, Feb. 2022, doi: 10.3390/ma15051683.
 
 [2] R. L. Taylor, K. S. Pister, and G. L. Goudreau, "Thermomechanical analysis of viscoelastic solids," *Int. J. Numer. Methods Eng.*, vol. 2, no. 1, pp. 45–59, Jan. 1970, doi: 10.1002/nme.1620020106.
+
+## Post-hoc note, 2026-12-01: input and referent uncertainty (campaign 15, part 15A)
+
+Added after campaign 15, part 15A (`results/15A-uncertainty-05.md`; protocol `results/15A-protocol.md` with amendment A1).
+Nothing above is edited, and the primary verdict under `results/05-protocol.md` stands.
+
+- **Model form is not established as the cause.** 15A gave every one of the 54 inputs of model VE-P a range and propagated them
+  (range-end, corner and 16 random-vertex runs at n = 12). The model interval contains the measured value after each of the three
+  steps; under 15A's hashed rule all three are "consistent", with overlap beginning at k* = 0.055, 0.21 and 0.19 of the assumed
+  widths. Runs fall on both sides of each measured value; the nearest are 0.1557, 0.8926 and 0.6595 mm (measured 0.160, 0.887,
+  0.620 mm). One input alone reaches step 2: the EMC CTE below Tg at about −26 % (5.2 ppm/K), close to the α₁ = 5.16 ppm/°C of the
+  calibration above. So the 1.68x and 1.62x misses are one possible effect of model form, not the established one: input
+  uncertainty at these ranges is not excluded.
+- **The ranges are not measured uncertainties.** All 54 are assumed: 21 a generic ±30 %, 21 the rounding of a printed digit, the
+  rest this campaign's own bounds, the paper's own text or an assumed width. The measured values carry only their printed digit
+  (±0.0005 mm). Sourced, narrower ranges could change the result.
+- **The interval is the linear model's.** At w/t 1.15 and 0.96 the small-deflection model is outside its range, and 07's nonlinear
+  plate lowers W by 20 % and 15 % at the nominal inputs. 15A does not decide between model form and input uncertainty.
