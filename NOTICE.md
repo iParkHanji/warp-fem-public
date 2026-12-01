@@ -31,6 +31,8 @@ Licence of all three: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), 
 Material values are quoted with citation in the campaign reports. The figure images and a text extract of Chen et al. are in
 `results/05/paper/` (see the NOTICE file there). `results/14/r2-*.json` hold values read from Fig. 6 of Cheng et al. and Fig. 5
 of Hu et al. (CC BY 4.0); the figure images are not included. Changes: pixel readings converted to numbers.
+`results/16/r2-fig67.json` holds values read from Figs. 6a and 7 of Cheng et al. (CC BY 4.0); the figure images are not included.
+Changes: pixel and by-eye readings converted to numbers.
 `results/15A-*.md` and `results/15A/` use values of Chen et al. (CC BY 4.0) as model inputs and compare with their measured
 values, quoted with citation; no figure image is added.
 

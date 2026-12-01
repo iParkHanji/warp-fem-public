@@ -527,3 +527,23 @@ the hold-out verdict under `results/03-protocol.md` (fail) stands.
   ranges could change the result.
 - The paper's own viscoelastic FEM (TV1 30.6 → 53.6 µm, Sec. 9) still makes model form a likely cause. Campaign 14 does
   not decide between the two.
+
+## Post-hoc note, 2026-12-01: the paper's viscoelastic mould compound added (campaign 16)
+
+Added after campaign 16 (`results/16-cheng-ve.md`; protocol `results/16-protocol.md`). Nothing above is edited, and the
+hold-out verdict under `results/03-protocol.md` (fail) stands.
+
+- **Relaxation of the EMC is not the missing physics.** Campaign 16 added the paper's viscoelastic EMC (the Table 3 Prony
+  series and the shift of its Eq. 4; E0 and the reference temperature read twice from Figs. 7 and 6a; cooling time assumed,
+  10 min to 6 h) with every other input as in this campaign's primary, no calibration and no cure shrinkage. W rises to
+  143.2 / 130.4 / 123.4 µm, 2.9 to 3.25 times the measured means (the elastic model above: 1.8 to 1.9 times), at every
+  setting of the readings and the cooling time. About four fifths of the rise is the relaxation, the rest the paper's lower
+  glassy modulus. This holds under that campaign's assumptions: one tensile relaxation function with a constant Poisson
+  ratio, E0 independent of temperature, the cooling time in the assumed range.
+- The paper's own FEM rises too (TV1 30.6 → 53.6 µm, Sec. 9), but from an elastic baseline three times lower than ours, so
+  the gap between the two models lies in the elastic model (inputs, die-attach temperature, staging), not in the
+  viscoelastic part.
+- The thickness trends move towards the measured ones (die 12.0 → 7.0 µm against 3.2; mould 13.8 → 12.7 µm against 8.2).
+  Under campaign 16's trend rule (new there, fixed before its runs) the mould trend passes and the die trend is not decidable.
+- What remains of Sec. 9's diagnosis: cure shrinkage (not in the paper, not tested) and the inputs (campaign 14: not
+  excluded at assumed ranges).

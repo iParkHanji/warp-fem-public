@@ -14,7 +14,7 @@ Check with, for example: `awk 'NF>=2 && length($1)==64 {print $1"  "$2}' results
 
 Every hashed protocol and amendment (all `*-protocol*.md` and `*amendment*.md` files named in a record) still matches its recorded hash.
 
-Eight hashed scripts of campaigns 03 to 13 no longer match (campaigns 14 and 15 are in their own sections at the end). This is accepted. In each of them only the path lines changed (plus one added line that defines the repository root from `__file__`, where a Python path needed it): a hard-coded absolute path to the
+Eight hashed scripts of campaigns 03 to 13 no longer match (campaigns 14, 15 and 16 are in their own sections at the end). This is accepted. In each of them only the path lines changed (plus one added line that defines the repository root from `__file__`, where a Python path needed it): a hard-coded absolute path to the
 author's machine was replaced by a path computed from the script's own location (`sys.path.insert(0, ...)`, `cd ...`). No rule,
 threshold or formula was changed. `scripts/gci_mesh.py` is the one exception to "only path lines": in addition, the block that read
 campaign 10's stored results was removed, because campaign 10 is not part of this release.
@@ -109,3 +109,25 @@ phase-2 driver was changed by A2, so the table uses the A2 record for these two 
 | `scripts/uq15c_quant.py` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` | `470cd6a96f09166b2cc8bb369fbbbfae4b50ccce8a39bf0d33b6505451036f06` |
 | `scripts/uq15c_verify.py` | `4c1e0a6f3bf7bb0371745821daef11635e9f5ac5f07bfc5aba417144ef7ba934` | `4c1e0a6f3bf7bb0371745821daef11635e9f5ac5f07bfc5aba417144ef7ba934` | `6a2be75145aa76f6f4f91ec65a979663b3e4abe54caf51179a8590ab14b32b41` |
 | `scripts/uq15c_worker.py` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` | `432325bf46aa0f14a6c6befec2b515af4920fb025969f085be50fc7fd6d2a9ef` |
+
+## Campaign 16
+
+Record: `results/16/protocol.sha256`, unchanged. It holds the hash of the protocol text and of the 10 `scripts/ve16_*` files as they were when it was written.
+
+- The protocol text (`results/16-protocol.md`) is byte-identical to the original and matches the record.
+- In the private source, 9 of the 10 scripts match the record. `scripts/ve16_chart.py` does not: it was edited after the hash, for the title of the trend panel only, and the report discloses this (section "Chart edit after the hash"; new hash begins `19490446`).
+- In this release, 10 of the 10 scripts were edited so that they find the repository from their own location (`_REPO`, `cd "$(dirname "$0")/.."`), and in `ve16_chart.py` the docstring no longer names a private virtual environment. Only those path and docstring lines changed; no rule, threshold or formula. Byte-identical to the private source: none. Result against the record: 0 of 10 match in this release.
+- `results/16/private/` (the paper and figure images) is not published. The derived tables are rebuilt from `results/16/runs/*.jsonl` by `scripts/ve16_analyze.py report`.
+
+| File | In the record | Private source now | This release |
+|---|---|---|---|
+| `scripts/ve16_analyze.py` | `e72a7c0ab7fa25c83285fdb1c63dcd16caad0aa5c879af04c9e5725f1af0214e` | `e72a7c0ab7fa25c83285fdb1c63dcd16caad0aa5c879af04c9e5725f1af0214e` | `10723b1dc4def7e4c4f9e150ddcfd9e494a4e54872d0d994ba53609c41d54caa` |
+| `scripts/ve16_chart.py` | `fa689ccd35d3cfbad23d884eea188d174680f99bf9adb73e1fbc0848e74c6055` | `19490446ff8fcce13617f7e56f46c716b94a41bcc0d676dc22f00a9be0229aab` | `c646f0c92a572d6442bc6b6299213b0c64d4c270203e3f8df2695938933389f2` |
+| `scripts/ve16_cheng.py` | `aa74ce151f2a1782ee0d33656ae3b6dc7009750c52d1eb131d106cdfea186e35` | `aa74ce151f2a1782ee0d33656ae3b6dc7009750c52d1eb131d106cdfea186e35` | `324c18b349c3e523fff524e2d054d4c30dd0eb611a6faef7d5c747458b28c5fd` |
+| `scripts/ve16_digitize.py` | `752da8c653ac2017acd537fba67d2dadbf7be072b140b02ba4321c80c7d8b20d` | `752da8c653ac2017acd537fba67d2dadbf7be072b140b02ba4321c80c7d8b20d` | `b2e83094248cb30d649c15b505c6ef52323713f522ec91ced089bb44e51b9365` |
+| `scripts/ve16_inputs.py` | `fd10d4f74e755dec2977ee7c13ca43a6854f0a2da71e4ece853f1d05457a9f61` | `fd10d4f74e755dec2977ee7c13ca43a6854f0a2da71e4ece853f1d05457a9f61` | `5c051a9f75e79a9dc21f58fa0713b907b973c594fda5bef52a29949e105caf59` |
+| `scripts/ve16_phase2.sh` | `7c922f9235cc88e6bc236fb1d30bd49e200f7f46dd5bce3824e49260a0a51317` | `7c922f9235cc88e6bc236fb1d30bd49e200f7f46dd5bce3824e49260a0a51317` | `ed369a340e345f7c7fed68a0a2ad12e49ecc48212f7cb7c8ded7ffb97007234e` |
+| `scripts/ve16_plan.py` | `0ccdcd126abc265712ed30a07256725eb588d64dab486927de874ff043e280d3` | `0ccdcd126abc265712ed30a07256725eb588d64dab486927de874ff043e280d3` | `fa2580775da39482340f67e054c5f2566307c43389408b3a5d2ab0fd599321a0` |
+| `scripts/ve16_pool.py` | `6271fc2ce344fef399d77fd12c26f8d5bade69fba1af8464730e4c06c01d9021` | `6271fc2ce344fef399d77fd12c26f8d5bade69fba1af8464730e4c06c01d9021` | `c738efb3d31bb32cd85233323ad4a83c3646fc07e32c963d9f46b7435ebb3ea2` |
+| `scripts/ve16_verify.py` | `9a56152279ed2e30e24855a0753e2df5caf1181d1ac7cae77f60bb5106b4f7f5` | `9a56152279ed2e30e24855a0753e2df5caf1181d1ac7cae77f60bb5106b4f7f5` | `cc3d302d730fbbac1b9f333105e9a02ee68efacde4103951014987c6428eb195` |
+| `scripts/ve16_worker.py` | `4b5eb8f8dc76f8587314df129c18986c874a642f4b7c004c85af6f9060956549` | `4b5eb8f8dc76f8587314df129c18986c874a642f4b7c004c85af6f9060956549` | `70ef69c8cfb21745edcf96e6b20fe369e35248ccc6d3d2dd040e5bfd1f32c8f5` |
