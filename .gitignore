@@ -6,3 +6,5 @@ __pycache__/
 results/11/private/
 results/12/private/
 results/11B/private/
+# Campaign 14: downloaded public papers and figure crops stay out of git.
+results/14/private/

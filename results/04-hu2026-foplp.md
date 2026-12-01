@@ -603,3 +603,21 @@ its small-deflection range, so relative effects, not predictions):
 ## References
 
 [1] C.-P. Hu, M.-H. Shih, C.-C. Hung, and S.-J. Hwang, "Finite element analysis of warpage and debonding behavior in RDL-first and molding-first fan-out panel-level packaging," *Sci. Rep.*, vol. 16, Art. no. 27324, Jun. 2026, doi: 10.1038/s41598-026-47275-2.
+
+## Post-hoc note, 2026-12-01: input and referent uncertainty (campaign 14)
+
+Added after campaign 14 (`results/14-uncertainty-03-04.md`; protocol `results/14-protocol.md`, amendments A1 and A2).
+Nothing above is edited, and the verdict (none of 15 within 25 %) stands.
+
+- Campaign 14 gave each of 40 inputs a range (39 assumed, most of them ±30 %) and propagated them through this linear
+  model at h = 50 mm (step values within 4.5e-5 of h = 12.5 mm). The paper states no uncertainty for the measured values.
+- **Dielectric stress-free temperature 168.5 to 230 °C** (amendment A1; Table 4's 68.03 °C is the equivalent temperature of
+  the copper and dielectric mix, the paper's Eq. 24, which model P already carries as separate copper): step 1 "consistent";
+  steps 2 to 5 "not decidable" by the protocol's rule. For steps 3 to 5 the overlap exists only in the linear sum of
+  independent extremes: the model's own runs at the predicted minimum corners stay 1.6 to 16 times above the measured
+  values (step-5 D 1,641 µm against 459.8 µm).
+- With 68.03 °C as the lower end (the hashed protocol text), all 15 values overlap.
+- The conclusions above stand: at nominal inputs the model computes what its inputs imply (Result, at the top), and from step 2 on the
+  linear model is outside its small-deflection range, which campaign 14 did not address. At ranges this wide the
+  protocol's rule cannot exclude input error, but with the corrected temperature the runs themselves do not reach the
+  measurements from step 3 on.

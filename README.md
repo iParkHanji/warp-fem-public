@@ -32,6 +32,7 @@ Reports are in `results/`; the campaign number is the prefix. The numbering has 
 | 11 | Hydronic ground-floor circuit against Annex 71 Twin House O5 [1] (part A); pipe spacings on a Korean standard floor (part B, exploration) | `11-annex71-floor.md`, `11-protocol.md`, `11B-korean-floor.md`, `11-protocol-B.md`, `11B-amendment-A1.md` |
 | 12 | Campaign 11's robustness rule under joint variation of the assumed inputs | `12-joint-settings.md`, `12-protocol.md` |
 | 13 | The 09 twin with a truth that is not the fit's own discretisation | `13-twin-independent-truth.md`, `13-protocol.md`, `13-amendment-A1.md` |
+| 14 | Input and referent uncertainty for the Cheng [2] (03) and Hu [3] (04) comparisons: ranges for every input, propagation, and measured intervals | `14-uncertainty-03-04.md`, `14-protocol.md`, `14-protocol-A1.md`, `14-protocol-A2.md` |
 | - | Discretisation error (GCI) of the stored mesh studies | `gci-mesh-studies.md` |
 
 `MODELLING-APPROACHES.md` is a reference for choosing a model class and method. `scripts/` holds the models and run

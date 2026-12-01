@@ -509,3 +509,21 @@ jobs at once on the 18 cores; each job is essentially single-threaded.
 ## References
 
 [1] H.-C. Cheng, C.-L. Ma, and Y.-L. Liu, "Development of ANN-Based Warpage Prediction Model for FCCSP via Subdomain Sampling and Taguchi Hyperparameter Optimization," *Micromachines*, vol. 14, no. 7, Art. no. 1325, Jun. 2023, doi: 10.3390/mi14071325.
+
+## Post-hoc note, 2026-12-01: input and referent uncertainty (campaign 14)
+
+Added after campaign 14 (`results/14-uncertainty-03-04.md`; protocol `results/14-protocol.md`). Nothing above is edited, and
+the hold-out verdict under `results/03-protocol.md` (fail) stands.
+
+- **The paper does state a measured range.** Sec. 9 says no measurement uncertainty is given. Cheng et al. [1] print, beside
+  each measured average (49.4, 41.2 and 38.0 µm), a "Warpage range" of 42.0 to 58.0, 35.0 to 49.0 and 34.0 to 42.0 µm. The
+  number of units and what the range is (unit scatter or instrument) are not stated.
+- **Model form is not established as the cause.** Campaign 14 gave every one of 38 inputs a range (most of them an assumed
+  ±30 %, not a sourced one) and propagated them. The model interval contains all three measured values, and the measured
+  thickness trends (compared as averages, 8.2 and 3.2 µm); forward runs reach them, not only linear sums. The trends overlap
+  once the assumed ranges are at 0.40 (mould) and 0.26 (die) of their size. So "the failure points to the model form" in
+  Sec. 9 is one possible cause, not the established cause: input uncertainty at these ranges is not excluded. The largest
+  single contribution is the assumed ±30 % on copper's CTE (±107 µm on W), which no source here supports; sourced, narrower
+  ranges could change the result.
+- The paper's own viscoelastic FEM (TV1 30.6 → 53.6 µm, Sec. 9) still makes model form a likely cause. Campaign 14 does
+  not decide between the two.
