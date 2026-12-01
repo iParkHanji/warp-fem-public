@@ -536,8 +536,9 @@ hold-out verdict under `results/03-protocol.md` (fail) stands.
 - **Relaxation of the EMC is not the missing physics.** Campaign 16 added the paper's viscoelastic EMC (the Table 3 Prony
   series and the shift of its Eq. 4; E0 and the reference temperature read twice from Figs. 7 and 6a; cooling time assumed,
   10 min to 6 h) with every other input as in this campaign's primary, no calibration and no cure shrinkage. W rises to
-  143.2 / 130.4 / 123.4 µm, 2.9 to 3.25 times the measured means (the elastic model above: 1.8 to 1.9 times), at every
-  setting of the readings and the cooling time. About four fifths of the rise is the relaxation, the rest the paper's lower
+  143.2 / 130.4 / 123.4 µm at the primary inputs, 2.9 to 3.25 times the measured means (the elastic model above: 1.8 to
+  1.9 times); at each of the nine settings of the readings and the cooling time it lies above the elastic value, at 2.7 to
+  3.5 times the measured means. About four fifths of the rise is the relaxation, the rest the paper's lower
   glassy modulus. This holds under that campaign's assumptions: one tensile relaxation function with a constant Poisson
   ratio, E0 independent of temperature, the cooling time in the assumed range.
 - The paper's own FEM rises too (TV1 30.6 → 53.6 µm, Sec. 9), but from an elastic baseline three times lower than ours, so
