@@ -1,7 +1,7 @@
 # 15C: Input and referent uncertainty for campaign 11 (Annex 71 floor model)
 
-Date 2026-12-01. Apple M5 Max, CPU. Data: Kersken and Strachan [1] (CC BY-SA 4.0; per-day and per-interval values only in `results/15C/private/`, not published). No company data. Protocol `results/15C-protocol.md` (SHA-256 `d8034ba1…99bf` written 2026-12-01 10:36:40 KST, `results/15C/protocol.sha256`),
-amendment A1 `results/15C-protocol-A1.md` (disclosure of four ladder runs at range-end values, hash `827b0054…a728aa899`), amendment A2 `results/15C-protocol-A2.md` (the common unknowns counted once, hash `e7c27ed4…3b3c`, `results/15C/protocol-A2.sha256`). The protocol was not blind (its sec. 2). Method: campaign 14 [5].
+Date 2026-12-01. Apple M5 Max, CPU. Data: Kersken and Strachan [1] (CC BY-SA 4.0; per-day and per-interval values only in `results/15C/private/`, not published). No company data. Protocol `results/15C-protocol.md` (SHA-256 `d8034ba1…34bf` written 2026-12-01 10:36:40 KST, `results/15C/protocol.sha256`),
+amendment A1 `results/15C-protocol-A1.md` (disclosure of four ladder runs at range-end values, hash `827b0054…f728aa899`), amendment A2 `results/15C-protocol-A2.md` (the common unknowns counted once, hash `e7c27ed4…3b3c`, `results/15C/protocol-A2.sha256`). The protocol was not blind (its sec. 2). Method: campaign 14 [5].
 
 ## Answer
 

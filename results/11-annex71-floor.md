@@ -208,3 +208,14 @@ Nothing above is edited, and the verdicts under `results/11-protocol.md` stand.
   either.** The intervals are wide (heat ±25 to 30 %) and mostly from assumed ranges, so "consistent" means "not excluded".
 - The 0.3 % agreement of the heat total stays tied to the heat channel's off-reading (sec. 11): under the three data scenarios
   the measured total ranges from 185.35 to 208.00 kWh.
+
+## References added 2026-12-02 (erratum)
+
+The protocol's input table (`results/11-protocol.md` sec. 5) uses two standards that the References above did not list.
+Titles as given in report 15C [4]; the standards' texts were not read for this note, and the protocol names no edition.
+
+[2] ISO 6946, "Building components and building elements - Thermal resistance and thermal transmittance - Calculation
+methods" (report 15C names the 2017 edition).
+
+[3] CEN, "Water based surface embedded heating and cooling systems - Part 2: Floor heating: Prove methods for the
+determination of the thermal output using calculation and test methods," EN 1264-2.

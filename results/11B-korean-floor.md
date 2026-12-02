@@ -168,3 +168,9 @@ is stated above and is not part of the 2-D ranking.
   (line 34), which stay unchanged. "Common practice" itself has no opened source either, so the whole comparison is
   unsourced: read only the radius itself (R = p/2 = 50 mm at 100 mm pitch); whether a pipe can take it is a question
   for the pipe's data sheet, which was not opened. No result or verdict depends on it.
+
+## Erratum, 2026-12-02
+
+Protocol B (`results/11-protocol-B.md` line 43, hashed, left unchanged) gives reference [4] as "Bae et al. 2012"; the
+first author is Bai, as in protocol B's own reference list (line 202) and in this report's [4]. Found by the catalog
+trial sort; no result depends on it.

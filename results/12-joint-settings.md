@@ -89,3 +89,13 @@ The measured zero-flow readings (11's off-reading note) stay in; they affect P1 
 ## Files
 `results/12-protocol.md`, `results/12/protocol.sha256`, `results/12/queue.log`, `results/12/repro.log`, `results/12/summary.json`, `results/12/runs/` (`pred-<id>.json`, `eval-<id>.json` aggregates, logs), `results/12/ids.txt`,
 `scripts/joint12_design.py`, `joint12_run.py`, `joint12_eval.py`, `joint12_one.sh`, `joint12_queue.sh`, `joint12_runlog.sh`. Git-ignored: `results/12/private/` (series).
+
+## References (added 2026-12-02)
+
+[1] M. Kersken and P. Strachan, "Twin House Experiment IEA EBC Annex 71 Validation of Building Energy Simulation Tools -
+Specifications and dataset," Fordatis, Fraunhofer-Gesellschaft, 2020. [Online]. Available:
+https://doi.org/10.24406/fordatis/76.2 (the data set named at the top of this report; DOI as in `results/12-protocol.md`).
+
+[2] A. Saltelli, K. Aleksankina, W. Becker, P. Fennell, F. Ferretti, N. Holst, S. Li, and Q. Wu, "Why so many published
+sensitivity analyses are false: A systematic review of sensitivity analysis practices," Environ. Model. Softw., vol. 114,
+pp. 29-39, 2019, doi:10.1016/j.envsoft.2019.01.012 (preprint arXiv:1711.11359, as cited in `results/12-protocol.md` sec. 0).

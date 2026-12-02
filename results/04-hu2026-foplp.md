@@ -53,7 +53,7 @@ Nothing new was installed. Public paper only: Hu et al. [1]
 
 **What the paper's RDL-first case is.** A 600 × 700 mm glass carrier, 1.1 mm, with a silicon nitride
 warpage-control layer (WAL), a release layer and seven RDL layers built up in five process steps
-(Fig. 9). The paper measures panel warpage after each step and simulates it in Moldex3D with three
+(Fig. 9). The paper reports measured panel warpage after each step (who measured it, and how, is not stated) and simulates it in Moldex3D with three
 choices of stress-free ("reference") temperature (Table 4). **There is no die, no mould and no debond
 step in the RDL-first case**; those belong to the paper's molding-first case (680 × 680 mm steel
 carrier), for which the paper reports no measured value (it says a steel-carrier case "was compared
